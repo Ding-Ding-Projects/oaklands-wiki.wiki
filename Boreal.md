@@ -14,7 +14,7 @@
 | **Version Added** | 1.71.0 |
 | **Date Added** | December 1st, 2024 |
 
-Boreal is a special tree only obtainable in snowy peaks, [Snowlands](Snowy_Peaks) and in between. It takes the appearance of a translucent [Willow](Willow) tree, but with pink leaves and turquoise wood with an aurora inside and surrounding it.
+Boreal is a special tree only obtainable in snowy peaks, [Snowlands](Snowlands) and in between. It takes the appearance of a translucent [Willow](Willow) tree, but with pink leaves and turquoise wood with an aurora inside and surrounding it.
 
 It is obtainable by first waiting for an Aurora event in the server, then needing the [Auroracrest Axe](Auroracrest_Axe) to chop it down. It is one of, if not the hardest to obtain trees as it only spawns in a specific location, during a specific event, requires an expensive tool, and has no meteors containing it.
 

@@ -28,8 +28,8 @@
 
 ### Trivia
 
-- Due to an error in stats displayed in it's description, it was wrongly assumed, that it's stats are the same as [Tall Steel Pickaxe](Steel_Pickaxe). This mistake was corrected with the release of new UI.
-- It's axe counterpart is [Refined Axe](Refined_Axe). Despite being in the same "series", **Refined Axe** has a greater significance than it's pickaxe counterpart.
+- Due to an error in stats displayed in it's description, it was wrongly assumed, that it's stats are the same as [Tall Steel Pickaxe](Tall_Steel_Pickaxe). This mistake was corrected with the release of new UI.
+- It's axe counterpart is [Refined Axe](Tall_Refined_Axe). Despite being in the same "series", **Refined Axe** has a greater significance than it's pickaxe counterpart.
 
 ## Attribution
 

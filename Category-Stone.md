@@ -1,6 +1,6 @@
 # Stone
 
-28 articles.
+30 articles.
 
 - [Beigeslate](Beigeslate)
 - [Blackstone](Blackstone)
@@ -14,6 +14,7 @@
 - [Flameslate](Flameslate)
 - [Fungoidite](Fungoidite)
 - [Greygravel](Greygravel)
+- [Grime stone](Grime_stone)
 - [Grimestone](Grimestone)
 - [Icestone](Icestone)
 - [Lavaslate](Lavaslate)
@@ -24,6 +25,7 @@
 - [Red Clay](Red_Clay)
 - [Red Sandstone](Red_Sandstone)
 - [Rock Candy](Rock_Candy)
+- [Sand Stone](Sand_Stone)
 - [Sandslate](Sandslate)
 - [Sandstone](Sandstone)
 - [Smokeslate](Smokeslate)

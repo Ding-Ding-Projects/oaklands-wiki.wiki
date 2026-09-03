@@ -23,7 +23,7 @@ This Pickaxe has a unique ability due to its nature of being made from a [Icecre
 
 _Note: The Auroracrest Pickaxe will not transform if it is not an aurora event._
 
-- Gather the two materials needed • The [Icecrest Pickaxe](Icecrest_Pickaxe) can be bought from the [Ice Golem Shop](Ice_Golem_Shop) for $24,000. • The [Heart of Borealis](Heart_of_Borealis) can be found in the [Snowlands](Snowy_Peaks) during a Aurora event .
+- Gather the two materials needed • The [Icecrest Pickaxe](Icecrest_Pickaxe) can be bought from the [Ice Golem Shop](Ice_Golem_Shop) for $24,000. • The [Heart of Borealis](Heart_of_Borealis) can be found in the [Snowlands](Snowlands) during a Aurora event .
 
 With the materials acquired, proceed to the next step. For people who prefer a video guide, follow along with [this Youtube Video](https://youtu.be/C03I1t01w90).
 

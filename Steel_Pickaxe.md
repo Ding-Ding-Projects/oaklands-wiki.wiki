@@ -20,7 +20,7 @@
 
 ### Description
 
-**Tall Steel Pickaxe** is a pickaxe sold at [The Oak Depot](The_Oak_Depot) for $5,000. Despite the fact that [Tall Steel Axe](Steel_Axe) once had a short version of it, **Tall Steel Pickaxe** never had one.
+**Tall Steel Pickaxe** is a pickaxe sold at [The Oak Depot](The_Oak_Depot) for $5,000. Despite the fact that [Tall Steel Axe](Tall_Steel_Axe) once had a short version of it, **Tall Steel Pickaxe** never had one.
 
 A nice and affordable choice for intermediate players.
 
@@ -30,7 +30,7 @@ A nice and affordable choice for intermediate players.
 
 ### Trivia
 
-- It's axe counterpart is [Tall Steel Axe](Steel_Axe).
+- It's axe counterpart is [Tall Steel Axe](Tall_Steel_Axe).
 
 ## Attribution
 

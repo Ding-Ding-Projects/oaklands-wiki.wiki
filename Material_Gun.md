@@ -34,7 +34,7 @@ As you pay $5000, you gain +50µm space in your material gun.
 ### Trivia
 
 - The Material Gun can be found at [The](The_Oak_Depot) [Oak Depot](The_Oak_Depot).
-- It fills [schematics](Schematics) with materials such as trees, [rocks](Ore), ores, and [dyed items](Dye_Machine).
+- It fills [schematics](Schematics) with materials such as [trees](https://ding-ding-projects.github.io/oaklands-wiki/category/Trees/), [rocks](Ore), [ores](https://ding-ding-projects.github.io/oaklands-wiki/category/Ores/), and [dyed items](Dye_Machine).
 - The Material Gun has a gamepass available to maximize storage to infinity.
 - The Material Gun's tank will change texture and color to showcase the selected material.
 - The Material Gun resembles the Vacpack from the [Slime Rancher](https://en.wikipedia.org/wiki/Slime_Rancher) franchise.

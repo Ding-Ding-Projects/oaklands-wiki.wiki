@@ -48,7 +48,7 @@
 
 - Random map fixes
 - Fixed the [Floord Putter](Floord_Putter) having very bouncy movement
-- Fixed the [Metal Refineries](Steel_Refinery) bounding box, this may have shifted existing ones in the world
+- Fixed the [Metal Refineries](Metal_Refinery) bounding box, this may have shifted existing ones in the world
 - The jump button should no longer show while you have the [Refined Scooba](Refined_Scooba_Tank) gear equipped and enabled whilst driving
 - [Meteor](Meteor) craters now destroy any flowers/shrubs that were inside of it
 - [The First Time](Badges) achievement should now be awarded to the player

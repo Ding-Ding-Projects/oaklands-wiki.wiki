@@ -1,6 +1,6 @@
 # Trees
 
-69 articles.
+78 articles.
 
 - [Acacia](Acacia)
 - [Admin Tree](Admin_Tree)
@@ -10,6 +10,8 @@
 - [Baobab](Baobab)
 - [Birch](Birch)
 - [Blue Cotton Candy Tree](Blue_Cotton_Candy_Tree)
+- [Blue mushroom](Blue_mushroom)
+- [Blue pine](Blue_pine~1087)
 - [Blue Pine](Blue_Pine)
 - [Bluepinkgill Mushroom](Bluepinkgill_Mushroom)
 - [Bone Tree](Bone_Tree)
@@ -22,14 +24,19 @@
 - [Corrupt Acacia](Corrupt_Acacia)
 - [Corrupt Deadwood](Corrupt_Deadwood)
 - [Corrupted](Corrupted)
+- [Corrupted cactus](Corrupted_cactus~3323)
 - [Corrupted Cactus](Corrupted_Cactus)
 - [Corrupted palm](Corrupted_palm)
+- [Cotton Candy Tree](Cotton_Candy_Tree)
 - [Cottonwood](Cottonwood)
 - [Cypress](Cypress)
 - [Deadwood](Deadwood)
 - [Dogwood](Dogwood)
 - [Eel Kelp](Eel_Kelp)
+- [Electric Tree](Electric_Tree)
+- [Electrified](Electrified)
 - [Electrified Bamboo](Electrified_Bamboo)
+- [Electrified Kelp](Electrified_Kelp)
 - [Electrified Tree](Electrified_Tree)
 - [Ferwater Clover](Ferwater_Clover)
 - [Finlay Clover](Finlay_Clover)
@@ -37,6 +44,7 @@
 - [Frisply Clover](Frisply_Clover)
 - [Friva Clover](Friva_Clover)
 - [Frozen Cactus](Frozen_Cactus)
+- [Hallow tree](Hallow_tree~1825)
 - [Hallow Tree](Hallow_Tree)
 - [Joshua](Joshua)
 - [Juniper](Juniper)
@@ -62,6 +70,7 @@
 - [Red Maple](Red_Maple)
 - [Redwood](Redwood)
 - [Sakura](Sakura)
+- [Snow tree](Snow_tree~2415)
 - [Snow Tree](Snow_Tree)
 - [Spearmint Candy Cane](Spearmint_Candy_Cane)
 - [Spruce](Spruce)

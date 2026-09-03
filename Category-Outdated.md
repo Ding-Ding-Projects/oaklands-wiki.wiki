@@ -1,8 +1,9 @@
 # Outdated
 
-3 articles.
+4 articles.
 
 - [Ferwater](Ferwater)
+- [Ferwater Island](Ferwater_Island)
 - [River Caves](River_Caves)
 - [Uncertainty Cave](Uncertainty_Cave)
 

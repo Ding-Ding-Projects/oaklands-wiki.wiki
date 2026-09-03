@@ -14,7 +14,7 @@
 
 ### Description
 
-The **Gumdrop** is a holiday resource that spawns randomly across [Finlay](Finlay). It appears in two variants: **Red Gumdrop** and **Green Gumdrop**. Both variants function almost identically and differ only in appearance and price. Gumdrops are typically associated with **Christmas-related content** and are obtainable exclusively during seasonal events. When processed, Gumdrops do **not** produce standard cash and instead reward **snowflake currency only**.
+The **Gumdrop** is a holiday resource that spawns randomly across [Finlay](Finlay). It appears in two variants: **Red Gumdrop** and **Green Gumdrop**. Both variants function almost identically and differ only in appearance and price. Gumdrops are typically associated with **Christmas-related content** and are obtainable exclusively during seasonal [events](https://ding-ding-projects.github.io/oaklands-wiki/category/Events/). When processed, Gumdrops do **not** produce standard cash and instead reward **snowflake currency only**.
 
 Gumdrops are currently **unobtainable** naturally, and may only be obtained by trading with players, or, the next Christmas event if they are re-added.
 

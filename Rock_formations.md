@@ -14,7 +14,7 @@ gravestone formation
 
 circle formation
 
-1. shrine formation tree formation <span role="img" aria-label="Media not yet archived: shrine formation tree formation">shrine formation tree formation</span>   shrine formation tree formation <span role="img" aria-label="Media not yet archived: tree formation">tree formation</span>   tree formation    this thingi is a wip so il just be listing rock formations if you wanna add any you should consider to them being light slate (if theres none just use the one you found)
+1. shrine formation tree formation <span role="img" aria-label="Media not yet archived: shrine formation tree formation">shrine formation tree formation</span>  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Shrine.form.png/) shrine formation tree formation <span role="img" aria-label="Media not yet archived: tree formation">tree formation</span>  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Tree_formation.png/) tree formation    this thingi is a wip so il just be listing rock formations if you wanna add any you should consider to them being light slate (if theres none just use the one you found)
 
 ## Attribution
 

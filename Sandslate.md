@@ -18,7 +18,7 @@ You can help the Oaklands Wiki by expanding it. |
 
 ### Description
 
-**Sandslate** is a type of node that spawns on the mountains and in the caverns of the Oke Desert within [Ferwater Island](Ferwater).
+**Sandslate** is a type of node that spawns on the mountains and in the caverns of the Oke Desert within [Ferwater Island](Ferwater_Island).
 
 Raw Sandslate looks identical to the ground that is usually found at the top of the mountains that spawn the nodes themselves, being cracked with a tan-ish coloring, making them blend in better.
 

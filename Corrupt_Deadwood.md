@@ -17,7 +17,7 @@ You can help the Oaklands Wiki by expanding it. |
 
 The **Corrupted Deadwood** is a tree introduced during the **2024 Halloween Event.** Unlike the rest of the event, however, the Corrupted Deadwood and the other corrupted items were planned to be a permanent addition to the game.
 
-It can be obtained by exposing [Deadwood](Deadwood) to a spore made by [Mysterious Mushrooms](Mysterious_Mushrooms) (Formally found in the Desert on the [Ferwater Island](Ferwater) in the [Corrupt Biome](Corrupt_Biome)). It is identified by its small size, the lack of any leaves, and its purple corrupted color. Unlike other trees in the game, its sanded texture is different from the normal wood. It has a unique pattern of lighter-colored waves of purple.
+It can be obtained by exposing [Deadwood](Deadwood) to a spore made by [Mysterious Mushrooms](Mysterious_Mushrooms) (Formally found in the Desert on the [Ferwater Island](Ferwater_Island) in the [Corrupt Biome](Corrupt_Biome)). It is identified by its small size, the lack of any leaves, and its purple corrupted color. Unlike other trees in the game, its sanded texture is different from the normal wood. It has a unique pattern of lighter-colored waves of purple.
 
 Like any other material in the game, you can use logs, sanded, and planked Corrupted Deadwood to complete schematics.
 

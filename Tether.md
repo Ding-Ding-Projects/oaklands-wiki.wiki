@@ -14,7 +14,7 @@
 | **Version Added** | v1.43.0 |
 | **Status** | Obtainable |
 
-> unbox   unbox  _"A way to organize your wires, acts as a passthrough."_
+> unbox  [](https://ding-ding-projects.github.io/oaklands-wiki/file/RobloxScreenShot20260128_204536149.png/) unbox  _"A way to organize your wires, acts as a passthrough."_
 
 The **Tether** is a logic component that can be purchased from [Alan's AutoLogistics](Alan's_AutoLogistics). It holds wires.
 

@@ -23,7 +23,7 @@ The Wooden Bow is a flimsy piece of wood made into a bow. it is the Starter rang
 
 Like all other starter weapons, it is available without completing [The Arena.](The_Arena)
 
-Like all other ranged weapons it auto aims, which could make targeting a specific enemy a challenge.
+Like all other ranged [weapons](https://ding-ding-projects.github.io/oaklands-wiki/category/Tools/) it auto aims, which could make targeting a specific enemy a challenge.
 
 ## Attribution
 

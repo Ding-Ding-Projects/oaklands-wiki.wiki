@@ -18,7 +18,7 @@ _"A pre-historic Moai that looks like it does not belong here... Why is it in pe
 
 ### Description
 
-GIGANTIC MOAI is a very big moai statue that can be found on the [Pi island](Easter_Island) as well as the big rocks.
+GIGANTIC MOAI is a very big moai statue that can be found on the [Pi island](Pi_island) as well as the big rocks.
 
 ### Map of the island
 

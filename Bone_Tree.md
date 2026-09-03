@@ -17,14 +17,14 @@
 
 The **Bone Tree** was a limited tree released in the Halloween 2023 update, only spawning when a Halloween Meteor crashes. After the 1.60.0 update, the tree was readded permanently.
 
-The Bone Tree surrounded a central [Hallow Tree](Hallow_Tree) in groups of 4 or 5 when it spawned. It now spawns in the caves of the Oke Desert on [Ferwater Island](Ferwater).
+The Bone Tree surrounded a central [Hallow Tree](Hallow_Tree) in groups of 4 or 5 when it spawned. It now spawns in the caves of the Oke Desert on [Ferwater Island](Ferwater_Island).
 
 ### Trivia
 
 - This tree, along with the [Hallow Tree](Hallow_Tree) and the [Tree](Tree), was one of the only trees to have square shaped logs before it was changed.
 - This was the only tree that had leaves with player collisions.
 - Despite its similarities with the Hallow Tree, the Bone Tree is much easier to fell, requiring roughly 3-5 hits with the [Refined Axe](Refined_Axe) and 2 hits with the [Emberbane](Emberbane).
-- This is the corrupted bone tree. <span role="img" aria-label="Media not yet archived: This is the corrupted bone tree.">This is the corrupted bone tree.</span>   This is the corrupted bone tree.  When hit by a spore from the Mysterious Mushroom, it turns "Corrupted".
+- This is the corrupted bone tree. <span role="img" aria-label="Media not yet archived: This is the corrupted bone tree.">This is the corrupted bone tree.</span>  [](https://ding-ding-projects.github.io/oaklands-wiki/file/2560743343_9938675423_1728245283812.png/) This is the corrupted bone tree.  When hit by a spore from the Mysterious Mushroom, it turns "Corrupted".
 
 ## Attribution
 

@@ -17,9 +17,9 @@ After the map update, he now resides outside [Lighthouse](Lighthouse).
 
 ### History
 
-Before the map update there was a wanted poster for Jerry offering a [Tall Refined Axe](Refined_Axe) posted on the [Oak Depot](The_Oak_Depot). It has been removed since the update.
+Before the map update there was a wanted poster for Jerry offering a [Tall Refined Axe](Tall_Refined_Axe) posted on the [Oak Depot](The_Oak_Depot). It has been removed since the update.
 
-If you dropped a neon cheese on top of him he would turn angelic and spawn a [Tall Refined Axe](Refined_Axe). This is no longer working after the map update.
+If you dropped a neon cheese on top of him he would turn angelic and spawn a [Tall Refined Axe](Tall_Refined_Axe). This is no longer working after the map update.
 
 ## Attribution
 

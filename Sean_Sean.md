@@ -10,7 +10,7 @@
 
 ### Description
 
-**Sean Sean** was the owner of [Lacky Bargains](Lucky_Bargains) in 2024 Spring event.
+**Sean Sean** was the owner of [Lacky Bargains](Lacky_Bargains) in 2024 Spring event.
 
 ### Trivia
 

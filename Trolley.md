@@ -22,7 +22,7 @@ The **Trolley** is an object that can be purchased from [Jerry's Junk](Jerry's_J
 
 The Trolley is effectively a human-powered version of the [Basic Flatbed Trailer](Basic_Flatbed_Trailer). Objects can be placed on top of the Trolley, and they will attach to it, allowing the player to move multiple objects at once. If it tips over, it will immediately dump all of its cargo onto the ground.
 
-The Trolley cannot be grabbed by any grabbers.
+The Trolley cannot be grabbed by any [grabbers](https://ding-ding-projects.github.io/oaklands-wiki/category/Grabbers/).
 
 ### Trivia
 

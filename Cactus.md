@@ -17,7 +17,7 @@
 
 ### Description
 
-Cactus is a "wood" found on the island of [Ferwater](Ferwater) in the Oke Desert. It is green in color with a cactus like texture. The sanded wood is a whiteish light green color with no texture.
+Cactus is a "wood" found on the island of [Ferwater](Ferwater_Island) in the Oke Desert. It is green in color with a cactus like texture. The sanded wood is a whiteish light green color with no texture.
 
 Sometimes, it could produce [Pink Flowers](Green_Cactus_Flower) that could be sold raw or processed into a [Jar](Jar) by the use of a [Dye Machine](Dye_Machine).
 

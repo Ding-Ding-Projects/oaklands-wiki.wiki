@@ -15,7 +15,7 @@
 
 ### Description
 
-**Kelp** is a tree which can be found underwater nearby [Finlay Island](Finlay) and [Ferwater Island](Ferwater).
+**Kelp** is a tree which can be found underwater nearby [Finlay Island](Finlay_Island) and [Ferwater Island](Ferwater_Island).
 
 The sanded variant of Kelp is a slightly lighter shade than sanded [Finlay Clover](Finlay_Clover). This makes it a great cheap alternative to making grass on your base.
 

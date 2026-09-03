@@ -1,8 +1,9 @@
 # Interactive Items
 
-22 articles.
+24 articles.
 
 - [Anniversary Cake](Anniversary_Cake)
+- [Can of Beans](Can_of_Beans)
 - [Cascade of Chaos](Cascade_of_Chaos)
 - [Cauldron](Cauldron)
 - [Dice](Dice)
@@ -15,6 +16,7 @@
 - [Gold Coin](Gold_Coin)
 - [Large Bomb](Large_Bomb)
 - [Lil Viridan](Lil_Viridan)
+- [Menorach](Menorach)
 - [Menorah](Menorah)
 - [Miner's Lamp](Miner's_Lamp)
 - [Nuclear Warhead](Nuclear_Warhead)

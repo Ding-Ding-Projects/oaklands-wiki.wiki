@@ -22,7 +22,7 @@ The **Hallow Tree**, not to be confused with the [Bone Tree](Bone_Tree), spawns 
 ### Tips
 
 - Bring a [Healing Coil](Healing_Coil) or a [Fusion Coil](Fusion_Coil) when the meteor lands. This allows you to take breaks from the Hallow Eye's damage and continue chopping it down.
-- Hallow Trees are extremely tough. The [Emberbane's](Emberbane) special ability does not work if the tree hasn't been chopped off, although it will work once it has been chopped. A [Living Axe](Living_Axe) is recommended for cutting the tree to make it easier to carry around (although you can use a Grabber) and a [Tall Refined Axe](Refined_Axe) is recommended for chopping the tree into smaller pieces.
+- Hallow Trees are extremely tough. The [Emberbane's](Emberbane) special ability does not work if the tree hasn't been chopped off, although it will work once it has been chopped. A [Living Axe](Living_Axe) is recommended for cutting the tree to make it easier to carry around (although you can use a Grabber) and a [Tall Refined Axe](Tall_Refined_Axe) is recommended for chopping the tree into smaller pieces.
 
 ### Trivia
 

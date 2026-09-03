@@ -11,7 +11,7 @@
 
 ### Overview
 
-Gizmo's Observatory is a shop located in the [Snowlands](Snowy_Peaks). It is primarily accessible through taking a [cable car](Snowdrift_Station_A_&_B) available up the hill when entering the [Snowlands](Snowy_Peaks). It is owned by [Gizmo](Gizmo).
+Gizmo's Observatory is a shop located in the [Snowlands](Snowlands). It is primarily accessible through taking a [cable car](Snowdrift_Station_A_&_B) available up the hill when entering the [Snowlands](Snowlands). It is owned by [Gizmo](Gizmo).
 
 #### Notes:
 

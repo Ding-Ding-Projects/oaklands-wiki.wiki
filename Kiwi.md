@@ -14,7 +14,7 @@ _"A brown fruit with a green inside! Some even say that Kiwi birds are made out 
 
 ### Description
 
-The **Kiwi** is an item that can be found on bushes on [Ferwater Island](Ferwater).
+The **Kiwi** is an item that can be found on bushes on [Ferwater Island](Ferwater_Island).
 
 It may be sold to [Jer Junkman](Jer_Junkman) for $180 per **Kiwi**. In its jam form it may be sold for $720
 

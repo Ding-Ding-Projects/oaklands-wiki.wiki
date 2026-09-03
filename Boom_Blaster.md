@@ -16,7 +16,7 @@
 
 ### Description
 
-**Boom Blaster** is a piece of equipment that can be used to shoot any type of explosive, it can also store any amount of any type. it can be purchased for $14,000 at [Dugg's Digging](Dugg's_Digging).
+**Boom Blaster** is a piece of equipment that can be used to shoot any type of [explosive](https://ding-ding-projects.github.io/oaklands-wiki/category/Explosives/), it can also store any amount of any type. it can be purchased for $14,000 at [Dugg's Digging](Dugg's_Digging).
 
 To load the Boom Blaster just hover over a loadable explosive, if it is loadable, it will turn white, click to add to the ammunition.
 

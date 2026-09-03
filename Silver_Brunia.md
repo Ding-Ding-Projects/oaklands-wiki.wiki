@@ -10,7 +10,7 @@
 
 _"Brunia is a unique flower known for its silvery-grey foliage and striking spherical blooms. It is often used in floral arrangements for its elegant and modern appearance, symbolizing resilience and subtle beauty."_
 
-The Silver Brunia is a flower that can be found in the [Snowy Peaks](Snowy_Peaks). It can be sold to [Jer Junkman](Jer_Junkman) for 270$
+The Silver Brunia is a flower that can be found in the [Snowy Peaks](Snowlands). It can be sold to [Jer Junkman](Jer_Junkman) for 270$
 
 ## Attribution
 

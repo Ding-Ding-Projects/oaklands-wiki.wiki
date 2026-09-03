@@ -10,7 +10,7 @@
 
 ### Description
 
-The **Classic Biome**, also known as the **Classic Island**, is a remote area accessed via a the shoreline of [Ferwater](Ferwater). The Classic Biome is a small archipelago of islands textured with classic studs. It contains classic trees, rocks, and ores, as well as an NPC that will trade Steel tools for Classic ones (Pickaxe and Axe only).
+The **Classic Biome**, also known as the **Classic Island**, is a remote area accessed via a the shoreline of [Ferwater](Ferwater_Island). The Classic Biome is a small archipelago of islands textured with classic studs. It contains classic trees, rocks, and ores, as well as an NPC that will trade Steel tools for Classic ones (Pickaxe and Axe only).
 
 ### Important Locations and Quests
 
@@ -38,7 +38,7 @@ Two types of Stone and two types of Ores spawn in the Classic Biome.
 ### Trivia
 
 - The Classic Biome was made by two members of the Discord server. If you're in the server, you can click [here](https://discord.com/channels/865737627712749579/1309957319433523270/1328770952523288667) to see the announcement - they're credited at the end of the message.
-- Interestingly, the Classic Biome is shaped like the [Linked Sword](Linked_Sword) (note the curved handguard and large pommel), an item bought in the Classic Store. This could possibly link the biome to the [King Statues](King_Statues), who all wield classic-Roblox era swords. Classic Biome, outlined to show it's sword-like shape   Classic Biome, outlined to show it's sword-like shape
+- Interestingly, the Classic Biome is shaped like the [Linked Sword](Linked_Sword) (note the curved handguard and large pommel), an item bought in the Classic Store. This could possibly link the biome to the [King Statues](King_Statues), who all wield classic-Roblox era swords. Classic Biome, outlined to show it's sword-like shape  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Classic_biome_outline.png/) Classic Biome, outlined to show it's sword-like shape
 
 ## Attribution
 

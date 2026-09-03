@@ -17,7 +17,7 @@
 
 ### Description
 
-Mushrooms are a type of Mushroom found in Uncertainty Cave found inside the Desert Canyons ([Ferwater Island](Ferwater)). (Also near the [Lighthouse](Lighthouse)) They are found scattered on the floor of the cave. Unlike [Mysterious Mushrooms](Mysterious_Mushrooms), they do not shoot projectiles.
+Mushrooms are a type of Mushroom found in Uncertainty Cave found inside the Desert Canyons ([Ferwater Island](Ferwater_Island)). (Also near the [Lighthouse](Lighthouse)) They are found scattered on the floor of the cave. Unlike [Mysterious Mushrooms](Mysterious_Mushrooms), they do not shoot projectiles.
 
 There are 4 colors of mushrooms. Red, green, blue, and purple.
 

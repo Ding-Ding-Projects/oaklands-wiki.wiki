@@ -15,7 +15,7 @@
 
 ### Description
 
-**Beigeslate** is one of the 6 nodes that can spawn around [Finlay Island](Finlay). These nodes can be found almost anywhere around the island and also can spawn on the smaller islands off the coast of Finlay Island. They don't spawn on the [Ferwater Island](Ferwater). These nodes can spawn in various range of sizes.
+**Beigeslate** is one of the 6 nodes that can spawn around [Finlay Island](Finlay_Island). These nodes can be found almost anywhere around the island and also can spawn on the smaller islands off the coast of Finlay Island. They don't spawn on the [Ferwater Island](Ferwater_Island). These nodes can spawn in various range of sizes.
 
 Its raw variant uses a pre-2022 Slate Roblox material. Its refined variant uses a pre-2022 Concrete Roblox material. Its forged variant uses a pre-2022 Cobblestone material. All versions use the same Pine Cone color.
 

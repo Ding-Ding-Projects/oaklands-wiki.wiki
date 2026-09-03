@@ -9,7 +9,7 @@
 
 _"A heart, crystallized from the love that the Borealis provides to all of Oaklands."_
 
-The **Heart of Borealis** can (rarely) be found anywhere in the [Snowlands](Snowy_Peaks) and [Icelands](Icelands) biome when there's an aurora event happening (the polar lights in the sky).
+The **Heart of Borealis** can (rarely) be found anywhere in the [Snowlands](Snowlands) and [Icelands](Icelands) biome when there's an aurora event happening (the polar lights in the sky).
 
 ### Appearance
 

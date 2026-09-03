@@ -12,7 +12,7 @@
 | **Version Added** | 1.4.1 |
 | **Date Added** | 3/10/2023 |
 
-The **Bridge** is a landmark in Oaklands. It connects [Finlay](Finlay) to [Ferwater](Ferwater).
+The **Bridge** is a landmark in Oaklands. It connects [Finlay](Finlay_Island) to [Ferwater](Ferwater_Island).
 
 ### Previous functionality
 

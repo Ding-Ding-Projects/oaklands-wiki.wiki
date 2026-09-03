@@ -2,7 +2,7 @@
 
 `Events`
 
-The **2023 Christmas Update** ([v1.45.0](Version_1.45.0)) was introduced on December 10th, 2023. It introduced a large amount of new items and new resources (tables below), and the [Snowlands](Snowy_Peaks). The Snowlands contain [Snow Trees](Snow_Tree) and [Icestone](Icestone).
+The **2023 Christmas Update** ([v1.45.0](Version_1.45.0)) was introduced on December 10th, 2023. It introduced a large amount of new items and new resources (tables below), and the [Snowlands](Snowlands). The Snowlands contain [Snow Trees](Snow_Tree) and [Icestone](Icestone).
 
 Meteor crashes were changed to Gift Drops (unofficial name) in this update, making [Meteor Cores](Meteor_Core) unobtainable for the duration. Gift Drops happen at the same location as meteor crashes, and spawn Christmas-related items and gifts. The gifts could no longer be purchased after December 24th.
 
@@ -63,7 +63,7 @@ In the tables below is a list of the new items, resources, and other changes.
 
 ### Trivia
 
-- For this update, the [Junior Scientist](Scientist_%28disambiguation%29)'s dialogue was changed.
+- For this update, the [Junior Scientist](Scientist)'s dialogue was changed.
 - This update introduced a new most expensive item to the [Oak Depot](The_Oak_Depot), being the [Gift of Christmas](Gift_of_Christmas). This item is valued at $75,000, compared to the previous most expensive item, the [Grabbiest Grabber](Grabbiest_Grabber), at $47,999 (Now the Grabby Grabber is also priced at $75,000).
 
 ## Attribution

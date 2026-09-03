@@ -15,7 +15,7 @@
 
 ### Description
 
-Fungoidite is one of the many nodes that can spawn on [Ferwater Island](Ferwater). These nodes can only be found in [Uncertainty Cave](Uncertainty_Cave).
+Fungoidite is one of the many nodes that can spawn on [Ferwater Island](Ferwater_Island). These nodes can only be found in [Uncertainty Cave](Uncertainty_Cave).
 
 Fungoidite's appearance can be charactized by having purple streaks that traverse the dark material of the stone. The refined version appears to have purple-hued layering slabs, and the forged version of this node can be described to having a texture reminiscent of bismuth, albeit purple.
 

@@ -1,6 +1,6 @@
 # Tools
 
-65 articles.
+73 articles.
 
 - [Admin Axe](Admin_Axe)
 - [Admin Chisel](Admin_Chisel)
@@ -24,13 +24,16 @@
 - [Grabby Grabber](Grabby_Grabber)
 - [Gravity Coil](Gravity_Coil)
 - [Healing Coil](Healing_Coil)
+- [Heavenly pollaxe](Heavenly_pollaxe~3317)
 - [Heavenly Pollaxe](Heavenly_Pollaxe)
 - [Icecrest Pickaxe](Icecrest_Pickaxe)
 - [Jar](Jar)
 - [Light Etcher](Light_Etcher)
+- [Lightning Bane](Lightning_Bane)
 - [Lightningbane](Lightningbane)
 - [Linked Sword](Linked_Sword)
 - [Living Axe](Living_Axe)
+- [Lunar staff](Lunar_staff~3325)
 - [Lunar Staff](Lunar_Staff)
 - [Magic Anchor Wand](Magic_Anchor_Wand)
 - [Material Gun](Material_Gun)
@@ -52,6 +55,7 @@
 - [Rusty Chisel](Rusty_Chisel)
 - [Rusty Pickaxe](Rusty_Pickaxe)
 - [Rusty Saw](Rusty_Saw)
+- [Shadow etcher](Shadow_etcher~4370)
 - [Shadow Etcher](Shadow_Etcher)
 - [Snowball Cannon](Snowball_Cannon)
 - [Speed Coil](Speed_Coil)
@@ -60,6 +64,10 @@
 - [Steel Chisel](Steel_Chisel)
 - [Steel Pickaxe](Steel_Pickaxe)
 - [Steel Saw](Steel_Saw)
+- [Stone Pickaxe](Stone_Pickaxe)
+- [Tall Refined Axe](Tall_Refined_Axe)
+- [Tall Steel Axe](Tall_Steel_Axe)
+- [Tall Steel Pickaxe](Tall_Steel_Pickaxe)
 - [Tape Measure](Tape_Measure)
 - [Uncertain Pickaxe](Uncertain_Pickaxe)
 - [Witches Brew](Witches_Brew)

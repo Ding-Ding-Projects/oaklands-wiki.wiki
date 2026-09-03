@@ -17,7 +17,7 @@
 
 ### Oak Tree
 
-The **Oak Tree** is a tree found in [Finlay Island](Finlay) and [Ferwater Island](Ferwater) at the _Grasslands, Farlands,_ and the _Savannah_. Other trees that can be found with this tree include [Spruce](Spruce), [Birch](Birch), [Red Maple](Red_Maple), and [Acacia](Acacia). Its characteristics include a medium-brown bark, green leaves, and a beige wood. Like all trees, ores, and rocks, the Oak Tree can be used for filling [schematics](Schematics) and [blueprints](Blueprint_Fabricator).
+The **Oak Tree** is a tree found in [Finlay Island](Finlay_Island) and [Ferwater Island](Ferwater_Island) at the _Grasslands, Farlands,_ and the _Savannah_. Other trees that can be found with this tree include [Spruce](Spruce), [Birch](Birch), [Red Maple](Red_Maple), and [Acacia](Acacia). Its characteristics include a medium-brown bark, green leaves, and a beige wood. Like all trees, ores, and rocks, the Oak Tree can be used for filling [schematics](Schematics) and [blueprints](Blueprint_Fabricator).
 
 ### Selling Price
 

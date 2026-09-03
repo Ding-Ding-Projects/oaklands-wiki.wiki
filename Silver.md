@@ -15,7 +15,7 @@
 
 ### Description
 
-**Silver** is an common, grey ore found on [Ferwater Island](Ferwater) within [Sandslate](Sandslate) nodes. It is found in the caves of the desert.
+**Silver** is an common, grey ore found on [Ferwater Island](Ferwater_Island) within [Sandslate](Sandslate) nodes. It is found in the caves of the desert.
 
 This ore can be easily mistaken for other ores like [Iron](Iron), [Zinc](Zinc), and [Tin](Tin) due to its brighter and darker shades in its forms.
 

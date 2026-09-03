@@ -12,7 +12,7 @@
 
 ### Description
 
-The **Corrupt Acacia** is part of the 2024 Halloween update. It can be obtained by exposing [Acacia](Acacia) to a spore made by [Mysterious Mushrooms](Mysterious_Mushrooms) (Formally found in the Desert on the [Ferwater Island](Ferwater) in the [Corrupt Biome](Corrupt_Biome))
+The **Corrupt Acacia** is part of the 2024 Halloween update. It can be obtained by exposing [Acacia](Acacia) to a spore made by [Mysterious Mushrooms](Mysterious_Mushrooms) (Formally found in the Desert on the [Ferwater Island](Ferwater_Island) in the [Corrupt Biome](Corrupt_Biome))
 
 NOTE: They have been confirmed as permanent.
 

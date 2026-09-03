@@ -10,7 +10,7 @@
 
 _"Snowdrop is a delicate white flower that blooms in early spring, symbolizing hope and renewal"_
 
-The Snowdrop is a sellable flower that can be found throughout the entire [Snowlands](Snowy_Peaks).
+The Snowdrop is a sellable flower that can be found throughout the entire [Snowlands](Snowlands).
 
 It can be sold to [Jer Junkman](Jer_Junkman) for 200$ per snowdrop. It can also be turned into Dye by using a **[Press Machine](Press_Machine)**.
 

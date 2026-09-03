@@ -42,7 +42,7 @@ The Blue Meteor or also known as The Electrified Meteor is just like the magma m
 
 - Meteor crash sites were first teased with the map destruction event prior to the map remake, where a meteor crashed into the original [Lighthouse](Lighthouse), causing Magma Trees to grow from it.
 - At one point the meteor was nerfed, having a chance to replace some or all of the Magma Trees inside with Ash Trees. This has since been reverted.
-- A full haul from a meteor crash site, when completely processed with a [sander](Industrial_Sander) and a [planker](Steel_Planker), can net the player anywhere between $35,000 and $50,000 depending on tree size and quantity.
+- A full haul from a meteor crash site, when completely processed with a [sander](Industrial_Sander) and a [planker](Metal_Planker), can net the player anywhere between $35,000 and $50,000 depending on tree size and quantity.
 
 ## Attribution
 

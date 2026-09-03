@@ -19,7 +19,7 @@ Required items&#160;:
 - [Flamethower](Flamethrower) ( alternatively, 3 [small bombs](Small_Bomb) or one [large bomb](Large_Bomb) )
 - [Grabbiest Grabber](Grabbiest_Grabber) ( optional, reccomended. )
 
-**Finding the Shrine&#160;:** The Aurora Shrine is located in the [Icelands](Snowy_Peaks) ( Informally called the Snowlands), It is reccomended to make your journey as soon as an aurora starts to avoid waiting for an aurora while in the shrine.
+**Finding the Shrine&#160;:** The Aurora Shrine is located in the [Icelands](Snowlands) ( Informally called the Snowlands), It is reccomended to make your journey as soon as an aurora starts to avoid waiting for an aurora while in the shrine.
 
 Heading to [Snowdrift Station A](Snowdrift_Station_A_&_B) and across the tram to [Snowdrift Station B](Snowdrift_Station_A_&_B) will place you close to the shrine already. Keeping right will take you to a sign that points toward the observatory, follow the icy path toward the ramp where it leads up to a higher point of the mountain, however, do not go up. Looking right and down the ramp, there is a drop that leads to a long, thick path where there is a breakable wall of ice. Jump down with your hearts and your explosive/flamethrower. Destroy the wall and walk through the cave.
 

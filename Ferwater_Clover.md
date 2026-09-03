@@ -17,7 +17,7 @@
 
 ### Description
 
-The **Ferwater Clover** is a massive four-leaf clover that only spawns in the grass of [Ferwater Island](Ferwater). It is just like [Finlay Clover](Finlay_Clover), but it has a slightly brighter tint of green, and has less spawn area as [Ferwater island](Ferwater) is mainly desert and the Ferwater Clover only spawns on grass.
+The **Ferwater Clover** is a massive four-leaf clover that only spawns in the grass of [Ferwater Island](Ferwater_Island). It is just like [Finlay Clover](Finlay_Clover), but it has a slightly brighter tint of green, and has less spawn area as [Ferwater island](Ferwater_Island) is mainly desert and the Ferwater Clover only spawns on grass.
 
 The Ferwater Clover was previously a limited time tree that would only spawn during the Saint Patrick's Day event. However, it now is permanently obtainable in lower quantities except for during the event.
 

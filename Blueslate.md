@@ -16,7 +16,7 @@
 
 ### Description
 
-**Blueslate** is one of the 6 ore holding stone nodes that spawns on [Ferwater Island](Ferwater). They're found throughout the entire island except the Oke desert. These nodes spawn in a medium range of sizes.
+**Blueslate** is one of the 6 ore holding stone nodes that spawns on [Ferwater Island](Ferwater_Island). They're found throughout the entire island except the Oke desert. These nodes spawn in a medium range of sizes.
 
 Despite its name, the blueslate isn't blue, but instead takes on a lighter grey color. It uses the new slate material texture for its raw form. In both refined and forged versions of the stone, it maintains the same or similar color.
 

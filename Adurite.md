@@ -26,8 +26,8 @@ Like every other material in the game, you can use refined and forged **Adurite*
 ### Trivia
 
 - Due to an **incorrect** translation string, it took the name of **[Mythril](Mythril)** for some time.
-- You can find **Adurite** in both **[Finlay](Finlay)** and **[Ferwater](Ferwater)**.
-- **[Mythril](Mythril)** and **Adurite** have the **exact** same texture, only the **ores** of both have different textures.
+- You can find **Adurite** in both **[Finlay](Finlay_Island)** and **[Ferwater](Ferwater_Island)**.
+- **[Mythril](Mythril)** and **Adurite** have the **exact** same texture, only the **[ores](https://ding-ding-projects.github.io/oaklands-wiki/category/Ores/)** of both have different textures.
 - Adurite can easily be missed in Lavaslate since it nearly matches the color of Lavaslate.
 
 ### Fun facts

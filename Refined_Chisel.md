@@ -26,7 +26,7 @@ Chisels are tools used to slice refined and forged ores into pieces and shave ro
 ### Trivia
 
 - Chisels are the only tools that do not have their stats listed in their descriptions, probably due to to the fact different tiers of chisels only vary in speed they can slice/shave an ore.
-- **Refined Chisel** was added significantly later than [Refined Axe](Refined_Axe) and [Refined Pickaxe](Refined_Pickaxe).
+- **Refined Chisel** was added significantly later than [Refined Axe](Tall_Refined_Axe) and [Refined Pickaxe](Tall_Refined_Pickaxe).
 
 ## Attribution
 

@@ -10,7 +10,7 @@
 - Everything that is limited will be using a new currency, Snowflakes! You can earn snowflakes from the new [Candycane trees](Candy_Cane_Tree), [snowballs](Snowball), or by talking to [Santa Claus](Santa_Claus) for a quest!
 - All of this content will officially disappear on December 30th, this countdown can be found in the [Advent Calendar](Christmas_Daily_Advent_Calendar) UI. Speaking of such...
 - Every day, you will be able to claim a reward from the [Advent Calendar](Christmas_Daily_Advent_Calendar). You have to play on that day to claim it, so don't miss it! Playing for 15 minutes will allow you to claim your beloved item!
-- A new permanent [snow biome](Snowy_Peaks) has been added to Oaklands! This is an extensive biome, with many awesome points of interest, new materials, forageables, and more!
+- A new permanent [snow biome](Snowlands) has been added to Oaklands! This is an extensive biome, with many awesome points of interest, new materials, forageables, and more!
 - A [cablecar](Snowdrift_Station_A_&_B) is the easiest way to navigate across the new snow region, but it comes at a cost: money! Is that worth the risk to you?
 - A new golem store has been added with many awesome items, it's quite cold down there!
 - 🟦🟩🟪 . ... 🟩🟪 . ... ..... 🟦🟦🟩🟪🟩 ....... 🟪 .... 🟪🟩 ..

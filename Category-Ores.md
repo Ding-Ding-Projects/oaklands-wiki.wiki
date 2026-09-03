@@ -1,6 +1,6 @@
 # Ores
 
-64 articles.
+71 articles.
 
 - [? ? ?](%3F_%3F_%3F)
 - [Adurite](Adurite)
@@ -13,6 +13,7 @@
 - [Boomite](Boomite)
 - [Brown Clay](Brown_Clay)
 - [Candycorn](Candycorn)
+- [CandyCorn](CandyCorn~1826)
 - [Catseye](Catseye)
 - [Chalkyslate](Chalkyslate)
 - [Cobalt](Cobalt)
@@ -24,6 +25,7 @@
 - [Fungoidite](Fungoidite)
 - [Gold](Gold)
 - [Greeb](Greeb)
+- [Grime stone](Grime_stone)
 - [Grimestone](Grimestone)
 - [Gumdrop](Gumdrop)
 - [Icestone](Icestone)
@@ -39,12 +41,14 @@
 - [Magnetite](Magnetite)
 - [Marble](Marble)
 - [Meteorite](Meteorite)
+- [Mithril](Mithril)
 - [Mythril](Mythril)
 - [Obsidian](Obsidian)
 - [OpalBlue](OpalBlue)
 - [OpalBrown](OpalBrown)
 - [OpalRed](OpalRed)
 - [Ore](Ore)
+- [Oreable](Oreable)
 - [Palladium](Palladium)
 - [Prismarine](Prismarine)
 - [Pyrite](Pyrite)
@@ -53,8 +57,11 @@
 - [Red Sand](Red_Sand)
 - [Red Sandstone](Red_Sandstone)
 - [Rosa Flama Quartz](Rosa_Flama_Quartz)
+- [Rosa Quartz](Rosa_Quartz)
 - [Rose Gold](Rose_Gold)
+- [Rose Quartz](Rose_Quartz)
 - [Sand](Sand)
+- [Sand Stone](Sand_Stone)
 - [Sandstone](Sandstone)
 - [Silver](Silver)
 - [Smokeslate](Smokeslate)

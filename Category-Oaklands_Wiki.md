@@ -1,8 +1,9 @@
 # Oaklands Wiki
 
-3 articles.
+4 articles.
 
 - [Badges](Badges)
+- [Main Page](Main_Page)
 - [Oaklands Wiki](Oaklands_Wiki)
 - [Schematics](Schematics)
 

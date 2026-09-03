@@ -10,7 +10,7 @@
 
 ### Description
 
-**Red Sand** is a common ore found on the shores of the Oke Desert on [Ferwater Island](Ferwater), and can only spawn in [Red Sandstone](Red_Sandstone) nodes found there. The ore is almost the exact same as normal [Sand](Sand), but with a redder tint in all three of its forms, hence its name. When forged it becomes Red Tinted Glass, however it cannot be dyed to a different color.
+**Red Sand** is a common ore found on the shores of the Oke Desert on [Ferwater Island](Ferwater_Island), and can only spawn in [Red Sandstone](Red_Sandstone) nodes found there. The ore is almost the exact same as normal [Sand](Sand), but with a redder tint in all three of its forms, hence its name. When forged it becomes Red Tinted Glass, however it cannot be dyed to a different color.
 
 ### Trivia
 

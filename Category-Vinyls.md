@@ -1,11 +1,12 @@
 # Vinyls
 
-28 articles.
+29 articles.
 
 - [Airship Serenity](Airship_Serenity)
 - [Blood Moon Rising](Blood_Moon_Rising)
 - [Brittle rille](Brittle_rille)
 - [Clair de Lune](Clair_de_Lune)
+- [Clare de Lune](Clare_de_Lune)
 - [Dark Alley](Dark_Alley)
 - [Dark Wizards](Dark_Wizards)
 - [Disco Alley](Disco_Alley)

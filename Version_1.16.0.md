@@ -8,7 +8,7 @@
 
 - Added the [Elevator](Elevator)! (can be bought at [Illumine](Illumine_Designs))
 - Added the [Blue Vinyl Player](Blue_Vinyl_Player)
-- Added 15 unique vinyls which can be bought all around the map
+- Added 15 unique [vinyls](https://ding-ding-projects.github.io/oaklands-wiki/category/Vinyls/) which can be bought all around the map
 - If two players hold a [linked sword](Linked_Sword), you can now fight!
 - [Mysterious Teacups](Mysterious_Teacup) and [Kallostide](Kallostide) now have [Stat Tool](Statistic_Tool) details
 - New main region music by Chrythm

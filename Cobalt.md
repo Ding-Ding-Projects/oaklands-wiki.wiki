@@ -15,7 +15,7 @@
 
 ### Description
 
-Cobalt has a light-yellow gray hue, mostly found on [Ferwater Island](Ferwater) in [Limestone](Limestone), [Chalkyslate](Chalkyslate), and [Blueslate](Blueslate).
+Cobalt has a light-yellow gray hue, mostly found on [Ferwater Island](Ferwater_Island) in [Limestone](Limestone), [Chalkyslate](Chalkyslate), and [Blueslate](Blueslate).
 
 ### Trivia
 

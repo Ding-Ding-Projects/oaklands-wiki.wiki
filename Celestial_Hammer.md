@@ -23,7 +23,7 @@ _"A hammer so strong, even Thor is scared of it! Smash into rocks, watch them fl
 
 ### Description
 
-The **Celestial hammer** is a pickaxe added in the **2024 Halloween Event**. It is obtainable during the event by placing a **Hardened Moon Rod** and a **[Waning Gibbous Moon Shard](Moon_Shard)** onto the altar found at the top of [**The Manor**](The_Monstrous_Manor).
+The **Celestial hammer** is a pickaxe added in the **2024 Halloween Event**. It is obtainable during the event by placing a **Hardened Moon Rod** and a **[Waning Gibbous Moon Shard](Moon_Shard)** onto the altar found at the top of [**The Manor**](The_manor).
 
 The **Celestial Hammer** applies a unique effect to any rocks it destroys, temporarily giving them low gravity, indicated by a light blue shine effect on the rock after it is mined.
 

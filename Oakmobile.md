@@ -22,7 +22,7 @@ The **Oakmobile** is a vehicle that can be purchased from the [Lighthouse](Light
 
 Unlike other vehicles in the game, the Oakmobile has no cargo space to store wood. Instead, the Oakmobile has a bench seat that can seat four players (including driver). Additionally, the Oakmobile has its hitch on the front rather in the back. The Oakmobile used to have fastest top speed of any vehicle in the game at 101 studs/s, with no slowdown for going offroad. However, due to the vehicle's incredibly short wheelbase, the Oakmobile is incredibly unstable and will flip over with ease. It also has limited steering angle to prevent it from simply flipping over while turning under acceleration.
 
-Unusually, the player can grab the headrest of the Oakmobile, allowing the user to lift it and move it. This allows the user to unflip the Oakmobile at any time. It cannot be moved by a grabber, however.
+Unusually, the player can grab the headrest of the Oakmobile, allowing the user to lift it and move it. This allows the user to unflip the Oakmobile at any time. It cannot be moved by a [grabber](https://ding-ding-projects.github.io/oaklands-wiki/category/Grabbers/), however.
 
 ### Trivia
 

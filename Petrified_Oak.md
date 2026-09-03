@@ -30,7 +30,7 @@ Like any other material in the game, you can use logs, sanded, and planked Petri
 
 ### Trivia
 
-- The petrified oaks are the hardest trees to cut down on the [Finlay](Finlay) island, taking less than a six full swings to cut down by the base via [Tall Refined Axe](Refined_Axe).
+- The petrified oaks are the hardest trees to cut down on the [Finlay](Finlay_Island) island, taking less than a six full swings to cut down by the base via [Tall Refined Axe](Tall_Refined_Axe).
 
 ## Attribution
 

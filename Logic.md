@@ -8,7 +8,7 @@ An example of a logic system using [Number Interfaces](Number_Interface) and [Ca
 
 ### Overview
 
-All logic-related structures can be purchased from [Alan's AutoLogistics](Alan's_AutoLogistics), located on [Finlay Island](Finlay) near the entrance to the [Acid Wastes](Acid_Wastes).
+All logic-related structures can be purchased from [Alan's AutoLogistics](Alan's_AutoLogistics), located on [Finlay Island](Finlay_Island) near the entrance to the [Acid Wastes](Acid_Wastes).
 
 Logic structures can be separated into four loose groups:
 
@@ -19,7 +19,7 @@ Logic structures can be separated into four loose groups:
 
 All structures that can interact with logic feature small square ports on the side of the device. Depending on the device, there may be a single port, or multiple ports. Whether a port is treated as input or output is not known until a user attempts to run a wire to it.
 
-A full list of structures is available at Category:Logic.
+A full list of structures is available at [Category:Logic](https://ding-ding-projects.github.io/oaklands-wiki/category/Logic/).
 
 ### Signals
 

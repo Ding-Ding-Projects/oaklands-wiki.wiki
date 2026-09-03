@@ -27,7 +27,7 @@ The description of the Pebble of Truth is encrypted using a Caesar cipher, rotat
 
 ( Edit: The clue is the words 'shift in time'. The duck shrine turns baby ducks into adult ducks which means it shifts time. )
 
-While the description nor the whispers provide any hints as to where to take the Pebble of Truth, if taken to the [Duck Shrine](Duck_Shrine) beneath the short arch bridge in [Finlay](Finlay). The Duck Shrine emits the same whispers as the Pebble of Truth does. Placing the Pebble or [Adult Glass Ducky](Glass_Ducky) there causes the shrine to begin charging up before letting out a massive explosion of energy, turning the Shrine's light red. The Pebble of Truth will not be consumed. The altar cannot be activated again by any other Pebble of Truth, but the same Pebble of Truth can be used to activate shrines in servers where it has not been activated.
+While the description nor the whispers provide any hints as to where to take the Pebble of Truth, if taken to the [Duck Shrine](Duck_Shrine) beneath the short arch bridge in [Finlay](Finlay_Island). The Duck Shrine emits the same whispers as the Pebble of Truth does. Placing the Pebble or [Adult Glass Ducky](Glass_Ducky) there causes the shrine to begin charging up before letting out a massive explosion of energy, turning the Shrine's light red. The Pebble of Truth will not be consumed. The altar cannot be activated again by any other Pebble of Truth, but the same Pebble of Truth can be used to activate shrines in servers where it has not been activated.
 
 After placing it
 

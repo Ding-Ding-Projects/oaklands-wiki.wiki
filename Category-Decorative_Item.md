@@ -1,6 +1,6 @@
 # Decorative Item
 
-24 articles.
+26 articles.
 
 - [Apple Pi](Apple_Pi)
 - [Beachball](Beachball)
@@ -15,6 +15,7 @@
 - [Kallostide](Kallostide)
 - [Lucky Clover](Lucky_Clover)
 - [Mannequin](Mannequin)
+- [Menorach](Menorach)
 - [Menorah](Menorah)
 - [Moai](Moai)
 - [Mysterious Teacup](Mysterious_Teacup)
@@ -24,6 +25,7 @@
 - [Sean's Lucky Headwear](Sean's_Lucky_Headwear)
 - [Spare Tire](Spare_Tire)
 - [Surfboard](Surfboard)
+- [Teapot](Teapot)
 - [THE OAK PIECE](THE_OAK_PIECE)
 - [Valentines Balloons](Valentines_Balloons)
 

@@ -11,7 +11,7 @@
 
 ### Description
 
-**Sapphire** is a new ore found in [Darkslate](Darkslate) in the caves under the [Snowlands](Snowy_Peaks). It looks similar to [Boomite](Boomite) in that it has large dark blue crystal-like shapes protruding from the rocks surface.
+**Sapphire** is a new ore found in [Darkslate](Darkslate) in the caves under the [Snowlands](Snowlands). It looks similar to [Boomite](Boomite) in that it has large dark blue crystal-like shapes protruding from the rocks surface.
 
 When refined, **sapphire** takes on a slight translucent appearance, allowing a player to see through it. When forged, the **sapphire** ingot takes on a foil-like texture while still staying translucent.
 

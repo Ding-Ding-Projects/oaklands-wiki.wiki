@@ -15,7 +15,7 @@
 
 ### Spider Tree
 
-The **Spider Tree** is a tree found in [Finlay Island](Finlay). It was released for the 2025 Halloween event, and when chopped down, drops [spiders](Spiders) ,[spider webs](Spider_Webs) and [plastic spiders](Plastic_Spiders).
+The **Spider Tree** is a tree found in [Finlay Island](Finlay_Island). It was released for the 2025 Halloween event, and when chopped down, drops [spiders](Spiders) ,[spider webs](Spider_Webs) and [plastic spiders](Plastic_Spiders).
 
 ### Selling Price
 

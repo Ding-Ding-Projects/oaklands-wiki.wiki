@@ -30,7 +30,7 @@ Finlay provides eight different property plots for players to load in. After the
 
 Finlay is connected to areas that are _completely_ unique - they are highly essential to progression:
 
-- [Ferwater](Ferwater) is a Savannah/Desert biome connected to Finlay by a bridge, which in turn allows access to the [Desert Highlands](Desert_Highlands) and [Uncertainty Cave](Uncertainty_Cave).
+- [Ferwater](Ferwater_Island) is a Savannah/Desert biome connected to Finlay by a bridge, which in turn allows access to the [Desert Highlands](Desert_Highlands) and [Uncertainty Cave](Uncertainty_Cave).
 - [Flowering Meadows](Flowering_Meadows) is a grassy flower biome fused to Finlay, and you can easily drive inside from the mainland.
 - An entrance to [Mike's Mines](Mike's_Mines), a cave system located near player spawn, which in turn serves as the entrance to the [Magma Caves](Magma_Caves).
 - An entrance to the [Acidlands](Acid_Wastes), a mid/late-game area, is located behind [Flowering Meadows](Flowering_Meadows) near the Lost Woods.
@@ -72,7 +72,7 @@ Mythril Forest
 Birch Ridge (Freecam)
 
 - Also known as "Birch Ridge" according to signage.
-- Located next to the bridge connecting Finlay to [Ferwater](Ferwater) and the smaller bridge that connects Finlay Grasslands to Finlay Taiga/Icelands.
+- Located next to the bridge connecting Finlay to [Ferwater](Ferwater_Island) and the smaller bridge that connects Finlay Grasslands to Finlay Taiga/Icelands.
 - High spawn rate of [Birch](Birch) trees.
 
 #### Taiga (Finlay)
@@ -80,7 +80,7 @@ Birch Ridge (Freecam)
 - May also be referred to as [Icelands](Icelands) to some players. Otherwise, Icelands is equivalent to [Snowy Peaks](Snowy_Peaks).
 - Location of [Alan’s Auto-Logistics](Alan's_AutoLogistics).
 - Has cerulean, blue-green grass.
-- Has several Player base spawn locations. Finlay Taiga <span role="img" aria-label="Media not yet archived: Finlay Taiga">Finlay Taiga</span>   Finlay Taiga
+- Has several Player base spawn locations. Finlay Taiga <span role="img" aria-label="Media not yet archived: Finlay Taiga">Finlay Taiga</span>  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Finlay_Taiga.png/) Finlay Taiga
 
 #### Farlands (Finlay)
 
@@ -143,7 +143,7 @@ Finlay Taiga Beach
 
 Finlay offers several functions as the main hub of Oaklands. Finlay has the [Resource Hub](Resource_Hub), which allows players to sell both processed and unprocessed goods. Finlay also contains five shops:
 
-- [Oak Depot](The_Oak_Depot): sells all of the basic [Schematics](Schematics), all starter and professional processing machinery, early and mid-game vehicle spawners, various tools, and various items.
+- [Oak Depot](The_Oak_Depot): sells all of the basic [Schematics](Schematics), all starter and professional processing machinery, early and mid-game [vehicle spawners](https://ding-ding-projects.github.io/oaklands-wiki/category/Vehicles/), various [tools](https://ding-ding-projects.github.io/oaklands-wiki/category/Tools/), and various items.
 - [Alan’s Auto-Logistics](Alan's_AutoLogistics): sells high-end vehicle spawners and logistical/electrical components.
 - [Mike's Mines Shop](Mike's_Mines): sells low-tier explosives.
 - [Lighthouse](Lighthouse): sells various specialty items, both decorational and functional, and 3 different sizes of [Storage Crates](Small_Crate).
@@ -163,11 +163,11 @@ The Elderwood Axe is the easiest secret tool to obtain - and really should be th
 
 #### The Pedestal Puzzle
 
-Finlay has two Pedestals, and Ferwater has one. The Pedestal Puzzle is used for the [Uncertain Pickaxe](Uncertain_Pickaxe) and [Adurite Key](Adurite_Key) secret quests.
+Finlay has two Pedestals, and Ferwater has one. The Pedestal Puzzle is used for the [Uncertain Pickaxe](Uncertain_Pickaxe) and [Adurite Key](Key) secret quests.
 
 - Pedestal 1 is located near the [Lighthouse](Lighthouse), in the center of the [Lost Woods](Lost_Woods).
 - Pedestal 2 is located at the edge of a rock in front of [Alan's Auto-Logistics](Alan's_AutoLogistics).
-- Pedestal 3 is located in the center of the Desert Canyon in [Ferwater](Ferwater).
+- Pedestal 3 is located in the center of the Desert Canyon in [Ferwater](Ferwater_Island).
 
 In short, first press the secret Red Button in [Mike's Mines](Mike's_Mines) to activate the Pedestal Puzzle - causing the pedestals themselves to have a glowing ring. Place [?&#160;?&#160;?](%3F_%3F_%3F) (Infused Ink) on all three pedestals for the Uncertain Pickaxe. Place [Refined Tools](Adurite_Key) on all three pedestals for the Adurite Key. The quest item will spawn on another pedestal in the [Acidlands](Acidlands).
 
@@ -239,7 +239,7 @@ Example of a Meteor spawning Magma and Ash Trees.
 Special types of trees can spawn during special events - typically describing a random weather event. Only Thunderstorm event trees are active at this time in Finlay. If you want to see meteor locations, see the updated Map of Finlay on the wiki! The trees that fall into this category are listed below:
 
 - [Magma Tree](Magma_Tree), rare rarity, late-game tree, appears at [Meteor](Meteor) impact sites in numbers of 2-5, but can also spawn in the [Magma Caves](Magma_Caves) naturally. High health, but also high-return value, sell processed for large profit.
-- An example of an Electrified Tree that spawned during a Thunderstorm. <span role="img" aria-label="Media not yet archived: An example of an Electrified Tree that spawned during a Thunderstorm.">An example of an Electrified Tree that spawned during a Thunderstorm.</span>   An example of an Electrified Tree that spawned during a Thunderstorm.  [Ash Tree](Ash_Tree), uncommon rarity, late-game tree, appears at [Meteor](Meteor) impact sites in numbers of 2-5, but can also spawn in the [Magma Caves](Magma_Caves) naturally. Not nearly as profitable as Magma Trees, but can be used as a dark material in builds.
+- An example of an Electrified Tree that spawned during a Thunderstorm. <span role="img" aria-label="Media not yet archived: An example of an Electrified Tree that spawned during a Thunderstorm.">An example of an Electrified Tree that spawned during a Thunderstorm.</span>  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Screenshot_2025-06-04_225754.png/) An example of an Electrified Tree that spawned during a Thunderstorm.  [Ash Tree](Ash_Tree), uncommon rarity, late-game tree, appears at [Meteor](Meteor) impact sites in numbers of 2-5, but can also spawn in the [Magma Caves](Magma_Caves) naturally. Not nearly as profitable as Magma Trees, but can be used as a dark material in builds.
 
 - [Electrified Tree](Electrified_Tree), uncommon rarity, tree variant, mid/late-game tree, appears during thunderstorms upon lightning striking any type of tree. Can spawn in an [Electrified Meteor](Meteor). High-return value, sell processed for large profit.
 - [Electrified Bamboo](Electrified_Bamboo), uncommon rarity, tree variant, mid/late-game tree, appears during thunderstorms upon lightning striking Bamboo near Ook Lake or in the Lost woods lake. Can spawn in an [Electrified Meteor](Meteor). High-return value, sell processed for large profit.
@@ -335,7 +335,7 @@ Magnetite node found in Finlay at night, glows a bright purple.
 - [Lithium](Lithium), common rarity, in [Smokeslate](Smokeslate).
 
 - [Quartz](Quartz), common rarity, in [Marble](Marble).
-- [Rosa Flama Quartz](Rosa_Flama_Quartz), uncommon rarity, in [Marble](Marble).
+- [Rosa Flama Quartz](Rose_Quartz), uncommon rarity, in [Marble](Marble).
 
 - [Sand](Sand), common rarity, in [Sandstone](Sandstone).
 - [Blue](OpalBlue), [Red](OpalRed), and [Brown Opal](OpalBrown), uncommon rarity, in [Blue](Blue_Clay), [Red](Red_Clay), and [Brown Clay](Brown_Clay) (low spawn rate in normal waters; guaranteed spawn in Desert Oasis and certain areas of the River Caves)
@@ -460,7 +460,7 @@ These locations are no longer in the game since the Oaklands map update - their 
 
 - [Jer's Junkyard](Jer's_Junkyard) (Retro Version) - a dilapidated version of the junkyard is now in Mythril Forest.
 - [Mike's Mines](Mike's_Mines) (Retro Version) - has been remade into a much more expansive cave system.
-- [Ook Lake](Ook_Lake) (Retro Version) - has be re-added to the game in [Ferwater](Ferwater) instead.
+- [Ook Lake](Ook_Lake) (Retro Version) - has be re-added to the game in [Ferwater](Ferwater_Island) instead.
 
 ### Trivia
 
@@ -468,7 +468,7 @@ These locations are no longer in the game since the Oaklands map update - their 
 - The [Lighthouse](Lighthouse) on Finlay used to be broken in half and served as the spawn for [Magma Trees](Magma_Tree); after the map update, the [Lighthouse](Lighthouse) returned to its former glory and as a result no longer spawns [Magma Trees](Magma_Tree).
 - After the map update, [Jer's Junkyard](Jer's_Junkyard) and its functions have been split into two locations. The [Resource Hub](Resource_Hub) is now the area to sell goods and [Jer's Junk](Jer's_Junkyard) has now been set up outside the [Lighthouse](Lighthouse).
 - Players used to be able to sell their materials at the [Oak Depot](The_Oak_Depot), but this feature has been removed in favor of the [Resource Hub](Resource_Hub).
-- The [Classic Store](Classic_Store) used to be on Finlay before being moved to [Ferwater](Ferwater) in the island expansion update. Currently, the Classic Store is in the [Classic Biome](Classic_Biome) from a following update.
+- The [Classic Store](Classic_Store) used to be on Finlay before being moved to [Ferwater](Ferwater_Island) in the island expansion update. Currently, the Classic Store is in the [Classic Biome](Classic_Biome) from a following update.
 
 ## Attribution
 

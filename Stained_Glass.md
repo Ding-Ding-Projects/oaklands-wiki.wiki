@@ -19,7 +19,7 @@ This stained glass is created by using [Dye Machine](Dye_Machine), by consuming 
 
 ### Trivia
 
-- When looking through [Statistic Tool](Statistic_Tool), It does not display properties like Ores do.
+- When looking through [Statistic Tool](Statistic_Tool), It does not display properties like [Ores](https://ding-ding-projects.github.io/oaklands-wiki/category/Ores/) do.
 - Stained glass cannot be sold and can only be used for building.
 
 ## Attribution

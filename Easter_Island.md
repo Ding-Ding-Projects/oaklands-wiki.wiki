@@ -11,7 +11,7 @@
 
 ### Description
 
-Also known as _Tutorial Island_, Pi Island contains ruins and huge chunks of [Lightslate](Lightslate) that are the biggest rocks that can be found in-game. The rocks unlike normal ones found on the mainland don't have any ores. The location is found roughly to the south-east of the beaches of the deserts of the [Ferwater Island](Ferwater). With the desert revamp changing its locations, it is highly recommended to use vehicles rather than swimming all the way there, and using the Refined Scuba Tank to drive underwater. On the center of the island spawns one [GIGANTIC MOAI](GIGANTIC_MOAI), which will only respawn after an 1-2 hour, though it is recommended to use a private/solo server as the moai has no owner when it first spawns, meaning others can take and/or claim it.
+Also known as _Tutorial Island_, Pi Island contains ruins and huge chunks of [Lightslate](Lightslate) that are the biggest rocks that can be found in-game. The rocks unlike normal ones found on the mainland don't have any ores. The location is found roughly to the south-east of the beaches of the deserts of the [Ferwater Island](Ferwater_Island). With the desert revamp changing its locations, it is highly recommended to use vehicles rather than swimming all the way there, and using the Refined Scuba Tank to drive underwater. On the center of the island spawns one [GIGANTIC MOAI](GIGANTIC_MOAI), which will only respawn after an 1-2 hour, though it is recommended to use a private/solo server as the moai has no owner when it first spawns, meaning others can take and/or claim it.
 
 A big chunk of [electric stone](Electrified_Rock) in Easter Island
 

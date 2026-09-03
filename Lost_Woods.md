@@ -1,6 +1,6 @@
 # Lost Woods
 
-The Lost Woods is a newly added area in [Finlay island](Finlay) as of May 2025's Terrain update, infested with zombies and skeletons, and rarely grUdge. It is low ground near the [Lighthouse](Lighthouse). There is a waterfall shielding a cave entrance to [Mike's Mines](Mike's_Mines).
+The Lost Woods is a newly added area in [Finlay island](Finlay_Island) as of May 2025's Terrain update, infested with zombies and skeletons, and rarely grUdge. It is low ground near the [Lighthouse](Lighthouse). There is a waterfall shielding a cave entrance to [Mike's Mines](Mike's_Mines).
 
 **[Petrified Oak](Petrified_Oak)** Trees are found here.
 

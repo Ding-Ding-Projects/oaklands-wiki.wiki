@@ -21,8 +21,8 @@
 ### Trivia
 
 - Grimestone's ore nodes are in the shape of mini spires, resulting in an elongated shape unlike other nodes.
-- In [1.71.0](Version_1.71.0), a major update to Oaklands, the [Acidlands](Acidlands) was removed and replaced with the [Snowlands](Snowy_Peaks). The location of **Grimestone**, [Uranium](Uranium), and [Greeb](Greeb) were all been moved to [Mike's Mines](Mike's_Mines) behind a destructible wall near the entrance of the Farland's (according to the Mike's Mine map) as a temporary home.
-- In 1.75.0 the [Acidlands](Acidlands) was brought back in the old location of the [Snowands](Snowy_Peaks).
+- In [1.71.0](Version_1.71.0), a major update to Oaklands, the [Acidlands](Acidlands) was removed and replaced with the [Snowlands](Snowlands). The location of **Grimestone**, [Uranium](Uranium), and [Greeb](Greeb) were all been moved to [Mike's Mines](Mike's_Mines) behind a destructible wall near the entrance of the Farland's (according to the Mike's Mine map) as a temporary home.
+- In 1.75.0 the [Acidlands](Acidlands) was brought back in the old location of the [Snowands](Snowlands).
 
 ## Attribution
 

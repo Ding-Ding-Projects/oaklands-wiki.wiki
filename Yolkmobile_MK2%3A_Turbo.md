@@ -17,7 +17,7 @@
 
 ### Trivia
 
-- **Yolkmobile Mk2: Turbo** is one of the two hand-carrying Vehicles, the other being the [Oakmobile](Oakmobile);
+- **Yolkmobile Mk2: Turbo** is one of the two hand-carrying [Vehicles](https://ding-ding-projects.github.io/oaklands-wiki/category/Vehicles/), the other being the [Oakmobile](Oakmobile);
 - This is one of the fastest cars in the game (101 studs/s).
 
 ### History

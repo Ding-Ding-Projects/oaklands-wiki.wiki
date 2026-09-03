@@ -14,7 +14,7 @@
 
 ### Overview
 
-The **Enoki Mushroom** can be found in the same cave as [Sapphire](Sapphire) in the [Snowlands](Snowy_Peaks). It sells for $125 raw and $500 in a dye jar. There is also a [golden](Golden_Enoki_Mushroom) version just like [apples](Apple).
+The **Enoki Mushroom** can be found in the same cave as [Sapphire](Sapphire) in the [Snowlands](Snowlands). It sells for $125 raw and $500 in a dye jar. There is also a [golden](Golden_Enoki_Mushroom) version just like [apples](Apple).
 
 ## Attribution
 

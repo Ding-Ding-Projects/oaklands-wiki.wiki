@@ -22,7 +22,7 @@ The **Living Axe**, sometimes referred to as the **Bamboo Axe**, is an axe that 
 
 ### Details
 
-The Living Axe is a medium sized hatchet with a handle made of bamboo, and what appears to be green stone as its blade. In its default state, the Living Axe is simply faster than the [Tall Refined Axe](Refined_Axe). Additionally, the Living Axe has four notable abilities:
+The Living Axe is a medium sized hatchet with a handle made of bamboo, and what appears to be green stone as its blade. In its default state, the Living Axe is simply faster than the [Tall Refined Axe](Tall_Refined_Axe). Additionally, the Living Axe has four notable abilities:
 
 1. The axe gains more swing power the more _rooted_ trees are nearby; this is most easily noticed in [Uncertainty Cave](Uncertainty_Cave) due to the high density of [Mushrooms](Mushrooms).
 2. it makes any tree it lands the finishing chop on nearly weightless, which allows for carrying around heavy trees like [Redwood](Redwood) and [Petrified Oak](Petrified_Oak) as if they weigh nothing. Although the description claims that this weightlessness is only temporary, it lasts indefinitely.

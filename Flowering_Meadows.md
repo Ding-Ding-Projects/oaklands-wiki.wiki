@@ -13,7 +13,7 @@
 
 ### Description
 
-The Flowering Meadows is a subregion located in [Finlay Island](Finlay). It is located to the left of Finlay's beach, and behind the [Resource Hub](Resource_Hub). It requires explosives, two [Small Bombs](Small_Bomb) to be exact to enter. There is a entrance on the other side of **Flowering Meadows** that doesn't need any explosives to enter.
+The Flowering Meadows is a subregion located in [Finlay Island](Finlay_Island). It is located to the left of Finlay's beach, and behind the [Resource Hub](Resource_Hub). It requires explosives, two [Small Bombs](Small_Bomb) to be exact to enter. There is a entrance on the other side of **Flowering Meadows** that doesn't need any explosives to enter.
 
 ### Stores and Locations
 

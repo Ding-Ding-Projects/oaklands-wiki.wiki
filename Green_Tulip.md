@@ -14,7 +14,7 @@ _"Green tulips are unique flowers with green petals, symbolizing fertility and r
 
 ### Description
 
-The **Green Tulip** are sellable common flowers, that can be found around in the [**Finlay**](Finlay) and [Flowering Meadows](Flowering_Meadows) regions. It can be sold to [**Jer Junkman**](Jer_Junkman) for 25$ per tulip. It can be turned into Dye by using a [**Press Machine**](Press_Machine).
+The **Green Tulip** are sellable common flowers, that can be found around in the [**Finlay**](Finlay_Island) and [Flowering Meadows](Flowering_Meadows) regions. It can be sold to [**Jer Junkman**](Jer_Junkman) for 25$ per tulip. It can be turned into Dye by using a [**Press Machine**](Press_Machine).
 
 When put into a [Composter](Composter), the fill level increases by ~1.92% per flower.
 

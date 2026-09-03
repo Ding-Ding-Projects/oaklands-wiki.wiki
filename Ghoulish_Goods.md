@@ -14,7 +14,7 @@
 
 ### Description
 
-**Ghoulish Goods** is a store that was added during the Halloween 2023 update. It sells various exclusive Halloween items, which include gifts, decorations and Vinyls. It is owned and run by the [Headless Horseman](Headless_Horseman).
+**Ghoulish Goods** is a store that was added during the Halloween 2023 update. It sells various exclusive Halloween items, which include gifts, decorations and [Vinyls](https://ding-ding-projects.github.io/oaklands-wiki/category/Vinyls/). It is owned and run by the [Headless Horseman](Headless_Horseman).
 
 ### Inventory
 
@@ -35,8 +35,8 @@ This table shows all items available at the store.
 ### Trivia
 
 - The eye at the top of the shop always stares at the players camera position.
-- The buyable Vinyls, [Fallen Fortress](Fallen_Fortress) and [Hallow Woods](Hallow_Woods), will apply a fog effect on anybody who is on the plot while the Vinyl is playing.
-- When the shop is approached fog will appear and the Vinyl [Fallen Fortress](Fallen_Fortress) will start playing.
+- The buyable [Vinyls](https://ding-ding-projects.github.io/oaklands-wiki/category/Vinyls/), [Fallen Fortress](Fallen_Fortress) and [Hallow Woods](Hallow_Woods), will apply a fog effect on anybody who is on the plot while the Vinyl is playing.
+- When the shop is approached fog will appear and the [Vinyl](https://ding-ding-projects.github.io/oaklands-wiki/category/Vinyls/) [Fallen Fortress](Fallen_Fortress) will start playing.
 
 ## Attribution
 

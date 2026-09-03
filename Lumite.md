@@ -15,7 +15,7 @@
 
 ### Description
 
-**Lumite** is a vibrant, fluorescent green **ore** found in [**Prismarine** **nodes**](Prismarine) in the [**caves of the River Biome**](River_Caves).
+**Lumite** is a vibrant, fluorescent green **[ore](https://ding-ding-projects.github.io/oaklands-wiki/category/Ores/)** found in [**Prismarine** **nodes**](Prismarine) in the [**caves of the River Biome**](River_Caves).
 
 Raw **Lumite** can be sold for **Lumite Credits** in the [**River Shop**](River_Shop) at a rate of **1 piece** for **1 credit**. These **credits** can be used to buy various **items** that aid in harvesting more **Lumite**. There is no minimum size requirement for exchanging Raw **Lumite** into **credits**.
 

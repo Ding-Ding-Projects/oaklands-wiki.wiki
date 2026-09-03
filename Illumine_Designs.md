@@ -14,7 +14,7 @@
 | **Island** | Ferwater, Desertlands |
 | **Music** | [https://www.youtube.com/watch?v=yFAcG4xlkQU Kevin MacLeod - Robobozo] |
 
-**Illumine Designs** is a shop found in the Oke Desert on [Ferwater Island](Ferwater). The focus of the shop is to sell advanced building materials, decorative items, and structures with functionality.
+**Illumine Designs** is a shop found in the Oke Desert on [Ferwater Island](Ferwater_Island). The focus of the shop is to sell advanced building materials, decorative items, and structures with functionality.
 
 [Normand Andy](Normand_Andy) is the shopkeeper at Illumine Designs.
 

@@ -15,7 +15,7 @@ _"Up. Down. Up. Down. Useful for hiding away your vechiles!"_
 
 ### Description
 
-The garage door is a door which can be purchased at [Illumine Designs](Illumine_Designs) for $3,200. Once placed it can be resized from 4x4x1 to 50x50x1 studs. It can be toggled open and closed by pressing E. It can also be opened through logic with an [interactor](Interactor). The logic number 5 and above will open it and every logic input below 5 will close them.
+The garage door is a door which can be purchased at [Illumine Designs](Illumine_Designs) for $3,200. Once placed it can be resized from 4x4x1 to 50x50x1 studs. It can be toggled open and closed by pressing E. It can also be opened through [logic](https://ding-ding-projects.github.io/oaklands-wiki/category/Logic/) with an [interactor](Interactor). The logic number 5 and above will open it and every logic input below 5 will close them.
 
 ### Trivia
 

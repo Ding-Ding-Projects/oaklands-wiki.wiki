@@ -27,7 +27,7 @@ You can help the Oaklands Wiki by updating it. |
 
 ### Ferwater (formerly Ferwater Island)
 
-**Ferwater**, formerly known as **Ferwater Island**, is a remote area accessed via a bridge from [Finlay](Finlay). While some common materials like [Oak](Oak) and [Birch](Birch) appear here, Ferwater contains more different types of trees, rocks, and ores compared to Finlay. In general, the material on Ferwater may be considered more valuable than the default materials offered on the surface of Finlay. [Scorpions](Scorpions) and [frogs](Frogs) can also be found here and be caught for money.
+**Ferwater**, formerly known as **Ferwater Island**, is a remote area accessed via a bridge from [Finlay](Finlay_Island). While some common materials like [Oak](Oak) and [Birch](Birch) appear here, Ferwater contains more different types of trees, rocks, and ores compared to Finlay. In general, the material on Ferwater may be considered more valuable than the default materials offered on the surface of Finlay. [Scorpions](Scorpions) and [frogs](Frogs) can also be found here and be caught for money.
 
 ### Notable Locations
 
@@ -99,7 +99,7 @@ The **Classic Archipelago** is an area where you can harvest retro materials (wh
 - [Classic Purple Cactus](Classic_Purple_Cactus), common rarity, early/mid-game tree, spawn on sand stud textures in the [Classic Biome](Classic_Biome).
 
 - [Classic Stone](Stone), common rarity, early-game ore, spawn throughout the [Classic Biome](Classic_Biome).
-- [Oreable](Ore), common rarity, early-game ore, spawn on Classic Stone nodes throughout the [Classic Biome](Classic_Biome).
+- [Oreable](Oreable), common rarity, early-game ore, spawn on Classic Stone nodes throughout the [Classic Biome](Classic_Biome).
 - [Bombastic](Bombastic), uncommon rarity, mid-game ore, spawn uncommonly on Classic Stone nodes throughout the [Classic Biome](Classic_Biome), spawn with high frequency near the [Classic Store](Classic_Store).
 - [Classic Sand](Classic_Sand), common rarity, early-game ore, spawn on sand stud textures in the [Classic Biome](Classic_Biome).
 

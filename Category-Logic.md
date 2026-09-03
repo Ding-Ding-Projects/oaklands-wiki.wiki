@@ -1,14 +1,17 @@
 # Logic
 
-44 articles.
+50 articles.
 
 - [14 Segment Display](14_Segment_Display)
 - [7 Segment Display](7_Segment_Display)
 - [AND Gate](AND_Gate)
 - [Binary Input](Binary_Input)
 - [Binary Output](Binary_Output)
+- [BITINComponent](BITINComponent)
+- [BITOUTComponent](BITOUTComponent)
 - [Blocker](Blocker)
 - [Button](Button)
+- [ButtonComponent](ButtonComponent)
 - [Calculator](Calculator)
 - [Camera](Camera)
 - [Collider](Collider)
@@ -38,12 +41,15 @@
 - [Red Laser](Red_Laser)
 - [Relay](Relay)
 - [Slider](Slider)
+- [SliderComponent](SliderComponent)
 - [Sustainer](Sustainer)
 - [Switch](Switch)
+- [SwitchComponent](SwitchComponent)
 - [Tether](Tether)
 - [Weather Sensor](Weather_Sensor)
 - [Wireless Receiver](Wireless_Receiver)
 - [Wireless Transmitter](Wireless_Transmitter)
+- [XAND Component](XAND_Component)
 - [XAND Gate](XAND_Gate)
 - [XOR Gate](XOR_Gate)
 

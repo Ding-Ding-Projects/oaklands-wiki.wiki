@@ -13,12 +13,12 @@
 2. [Yellow Rock Candy](Yellow_Rock_Candy) (Must be Forged)
 3. [Winter Star](Winter_Star)
 4. [Silver Sleigh Bell](Silver_Sleigh_Bell)
-5. Go to the [Santa's Workshop](Santa's_Workshop)(Placed correctly, it will create a particle effect.) Place the [Winter Star](Winter_Star) on the altar Use Winter Star     Place the [Yellow Rock Candy](Yellow_Rock_Candy) on the altar Use Yellow Rock Candy     Plave the [Silver Sleigh Bell](Silver_Sleigh_Bell) on the altar Use Silver Sleigh Bell     Go to the top floor of [Santa's Workshop](Santa's_Workshop).
-6. Place the [Winter Star](Winter_Star) on the altar Use Winter Star
-7. Place the [Yellow Rock Candy](Yellow_Rock_Candy) on the altar Use Yellow Rock Candy
-8. Plave the [Silver Sleigh Bell](Silver_Sleigh_Bell) on the altar Use Silver Sleigh Bell
+5. Go to the [Santa's Workshop](Santa's_Workshop)(Placed correctly, it will create a particle effect.) Place the [Winter Star](Winter_Star) on the altar Use Winter Star  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Winter_Star.png/)   Place the [Yellow Rock Candy](Yellow_Rock_Candy) on the altar Use Yellow Rock Candy  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Yellow_Rock_Candy.png/)   Plave the [Silver Sleigh Bell](Silver_Sleigh_Bell) on the altar Use Silver Sleigh Bell  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Silver_Sleigh_Bell.png/)   Go to the top floor of [Santa's Workshop](Santa's_Workshop).
+6. Place the [Winter Star](Winter_Star) on the altar Use Winter Star  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Winter_Star.png/)
+7. Place the [Yellow Rock Candy](Yellow_Rock_Candy) on the altar Use Yellow Rock Candy  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Yellow_Rock_Candy.png/)
+8. Plave the [Silver Sleigh Bell](Silver_Sleigh_Bell) on the altar Use Silver Sleigh Bell  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Silver_Sleigh_Bell.png/)
 9. Go to the top floor of [Santa's Workshop](Santa's_Workshop).
-10. Take your Silver Solstice Staff Take Silver Solstive Staff <span role="img" aria-label="Media not yet archived: Take Silver Solstive Staff">Take Silver Solstive Staff</span>
+10. Take your Silver Solstice Staff Take Silver Solstive Staff <span role="img" aria-label="Media not yet archived: Take Silver Solstive Staff">Take Silver Solstive Staff</span>  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Take_Silver_Solstive_Staff.png/)
 
 ## Attribution
 

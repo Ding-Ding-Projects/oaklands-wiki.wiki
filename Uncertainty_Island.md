@@ -15,7 +15,7 @@ The following content has been removed from the game or does not exist. |
 
 ### Description
 
-Uncertainty island is located on far west side of [Ferwater Island](Ferwater) behind the mountains. It can be accessed by swimming around the whole island, walking over the mountain or by using grabby grabber flight glitch.
+Uncertainty island is located on far west side of [Ferwater Island](Ferwater_Island) behind the mountains. It can be accessed by swimming around the whole island, walking over the mountain or by using grabby grabber flight glitch.
 
 The island has multiple lightslate nodes with ink as well as palm trees which are located on the beach.
 

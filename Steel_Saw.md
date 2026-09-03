@@ -20,7 +20,7 @@
 
 **Steel Saw** is a saw sold at [The Oak Depot](The_Oak_Depot) for $2000. Despite not having a "Tall" prefix in it's name, it's still a part the "Steel" tier of tools.
 
-Saws are tools used to cut off the bark of trees, increasing their price. Essentially, **Steel Saw** is a worse handheld version of [Metal Sander](Steel_Sander).
+Saws are tools used to cut off the bark of trees, increasing their price. Essentially, **Steel Saw** is a worse handheld version of [Metal Sander](Metal_Sander).
 
 ### Appearance
 

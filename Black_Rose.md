@@ -13,7 +13,7 @@ _"Black roses are mysterious and rare, symbolizing death or farewell."_
 
 ### Description
 
-The **Black Rose** are flowers, that can be found in the [Magma Cave](Magma_Caves).
+The **Black Rose** are flowers, that can be found in the [Magma Cave](Magma_Cave).
 
 It can be sold to [Jer Junkman](Jer_Junkman) for $300, or in the jar version for $1200
 
@@ -21,7 +21,7 @@ When put into a [Composter](Composter), the fill level increases by 4% per flowe
 
 ### Trivia
 
-- The **Black Rose** spawns on an invisible material in the [Magma Cave](Magma_Caves).
+- The **Black Rose** spawns on an invisible material in the [Magma Cave](Magma_Cave).
 
 ## Attribution
 

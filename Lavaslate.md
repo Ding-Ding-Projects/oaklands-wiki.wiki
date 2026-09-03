@@ -12,7 +12,7 @@
 | **Refined** | $24/stud |
 | **Forged** | $36/stud |
 
-Lavaslate is a common node found in the [Magma Cave](Magma_Caves). It has a unique dark red color which typically looks like black in the Magma Cave's lighting. It has large individual pieces, but comes in small nodes.
+Lavaslate is a common node found in the [Magma Cave](Magma_Cave). It has a unique dark red color which typically looks like black in the Magma Cave's lighting. It has large individual pieces, but comes in small nodes.
 
 ## Attribution
 

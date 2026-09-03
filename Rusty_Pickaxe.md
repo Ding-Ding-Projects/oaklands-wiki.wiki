@@ -29,7 +29,7 @@
 ### Trivia
 
 - Initially, player started off with a [Wooden Axe](Wooden_Axe) and a [Rusty Putter](Rusty_Putter). Only after the 1.27.0 update, new players would start with a set of a [Rusty Axe](Rusty_Axe) and a [Rusty Saw](Rusty_Saw), being then directed by the tutorial to buy a **Rusty Pickaxe** as well.
-- In early pre-release, players could buy a [Stone Pickaxe](Wooden_Pickaxe), alongside other "starter" tools. These being: [Wooden Chisel](Wooden_Chisel), [Wooden Saw](Wooden_Saw) and [Wooden Axe](Wooden_Axe). Only the latter would ever see the release.
+- In early pre-release, players could buy a [Stone Pickaxe](Stone_Pickaxe), alongside other "starter" tools. These being: [Wooden Chisel](Wooden_Chisel), [Wooden Saw](Wooden_Saw) and [Wooden Axe](Wooden_Axe). Only the latter would ever see the release.
 
 ## Attribution
 

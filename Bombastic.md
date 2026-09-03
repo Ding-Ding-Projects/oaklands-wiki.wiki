@@ -13,7 +13,7 @@
 
 ### Description
 
-****Bombastic**** is a relatively uncommon ore found only in the [Classic Biome](Classic_Biome), where the [Classic Store](Classic_Store) is located, both located off the shore of [Ferwater Island](Ferwater).
+****Bombastic**** is a relatively uncommon ore found only in the [Classic Biome](Classic_Biome), where the [Classic Store](Classic_Store) is located, both located off the shore of [Ferwater Island](Ferwater_Island).
 
 When Refined and forged, **Bombastic** takes on a honeycomb-like appearance.
 

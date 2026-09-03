@@ -26,7 +26,7 @@ There is a button **"Ignite"** so you can:
 
 1. You can use it like simple bombs. So try to detonate walls in caves
 2. You can also try to kill some monsters in [Acidlands](Acidlands) or [**Halloween monsters while blood moon**](Blood_Moon)
-3. It can be used to chop trees or mining ores in caves
+3. It can be used to chop [trees](https://ding-ding-projects.github.io/oaklands-wiki/category/Trees/) or mining [ores](https://ding-ding-projects.github.io/oaklands-wiki/category/Ores/) in caves
 4. You can also use it as decorations
 
 ## Attribution

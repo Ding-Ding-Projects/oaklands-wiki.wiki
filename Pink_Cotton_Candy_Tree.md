@@ -15,7 +15,7 @@
 
 ### Description
 
-The **Pink Cotton Candy Tree** spawns on the [Finlay Island](Finlay) in the [Flowering Meadows](Flowering_Meadows). They are worth more than their counterpart, the [Blue Cotton Candy Tree](Blue_Cotton_Candy_Tree).
+The **Pink Cotton Candy Tree** spawns on the [Finlay Island](Finlay) in the [Flowering Meadows](Flowering_Meadows). They are worth more than their counterpart, the [Blue Cotton Candy Tree](Cotton_Candy_Tree).
 
 ### Textures
 

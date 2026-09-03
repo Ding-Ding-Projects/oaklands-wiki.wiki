@@ -52,17 +52,17 @@ The following content has been removed from the game or does not exist. |
 
 ### Description
 
-The Abandoned Mine is a Mine located near the Bridge for the [Ferwater Island](Ferwater). This location is the starting point for the [Key](Adurite_Key) and [Uncertain Pickaxe](Uncertain_Pickaxe) quests.
+The Abandoned Mine is a Mine located near the Bridge for the [Ferwater Island](Ferwater_Island). This location is the starting point for the [Key](Key) and [Uncertain Pickaxe](Uncertain_Pickaxe) quests.
 
 ### Appearance
 
-Abandoned mine is a small room located inside of a cliff. Inside there are 3 pillars holding it from collapsing, as well as a blocked off trapdoor that as of date does not lead anywhere. Walls are decorated with unknown neon ores. To the left of the entrance a button is located with runes above it which can be translated to "TRIGGER". UI of the button itself states "Registry", while the interaction prompt states "PRESS TRIGGER". Pressing it activates the [Key](Adurite_Key) pedestals.
+Abandoned mine is a small room located inside of a cliff. Inside there are 3 pillars holding it from collapsing, as well as a blocked off trapdoor that as of date does not lead anywhere. Walls are decorated with unknown neon ores. To the left of the entrance a button is located with runes above it which can be translated to "TRIGGER". UI of the button itself states "Registry", while the interaction prompt states "PRESS TRIGGER". Pressing it activates the [Key](Key) pedestals.
 
 ### Gallery
 
 ### Trivia
 
-- For only a single patch, the trapdoor had a sign which read "Laboratory". Coincidentally, next update added the [Key](Adurite_Key) quest.
+- For only a single patch, the trapdoor had a sign which read "Laboratory". Coincidentally, next update added the [Key](Key) quest.
 
 ## Attribution
 

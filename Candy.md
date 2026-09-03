@@ -10,11 +10,11 @@
 
 #### 2024 Halloween event
 
-**Candy🍬** is a currency used during the 2024 Halloween Event, it is used to buy items from the [The Manor](The_Monstrous_Manor). It can be obtained by chopping down a [Hallow Tree](Hallow_Tree), a [Bone Tree](Bone_Tree) or a [Weeping Willow](Weeping_Willow) tree and by mining [Sweetstone](Sweetstone) and [Candycorn](Candycorn) and collecting [pumpkins](Pumpkin) or [Moon Shards](Moon_Shard) to sell them in [Resource Hub](Resource_Hub).
+**Candy🍬** is a currency used during the 2024 Halloween Event, it is used to buy items from the [The Manor](The_manor). It can be obtained by chopping down a [Hallow Tree](Hallow_Tree), a [Bone Tree](Bone_Tree) or a [Weeping Willow](Weeping_Willow) tree and by mining [Sweetstone](Sweetstone) and [Candycorn](Candycorn) and collecting [pumpkins](Pumpkin) or [Moon Shards](Moon_Shard) to sell them in [Resource Hub](Resource_Hub).
 
 #### 2025 Halloween event
 
-**Candy🍬** is a currency used during the [2025 Halloween Event](2025_Halloween_Event), it is used to buy items from the [The Manor](The_Monstrous_Manor). It can be obtained by chopping down a [Hallow Tree](Hallow_Tree), a [Bone Tree](Bone_Tree), a [Spider Tree](Spider_Tree) or a [Weeping Willow](Weeping_Willow) tree and by mining [Sweetstone](Sweetstone), [Catseye](Catseye) and [Candycorn](Candycorn) and collecting [pumpkins](Pumpkin), [Moon Shards](Moon_Shard), or [Ghosts](Ghosts) to sell them in [Resource Hub](Resource_Hub).
+**Candy🍬** is a currency used during the [2025 Halloween Event](2025_Halloween_Event), it is used to buy items from the [The Manor](The_manor). It can be obtained by chopping down a [Hallow Tree](Hallow_Tree), a [Bone Tree](Bone_Tree), a [Spider Tree](Spider_Tree) or a [Weeping Willow](Weeping_Willow) tree and by mining [Sweetstone](Sweetstone), [Catseye](Catseye) and [Candycorn](Candycorn) and collecting [pumpkins](Pumpkin), [Moon Shards](Moon_Shard), or [Ghosts](Ghosts) to sell them in [Resource Hub](Resource_Hub).
 
 ## Attribution
 

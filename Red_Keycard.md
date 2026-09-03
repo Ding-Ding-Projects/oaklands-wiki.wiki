@@ -11,7 +11,7 @@
 | **Function** | Used to get free passage between Snowdrift Stations. |
 | **Version Added** | Version 1.71.0 |
 
-The Red Keycard or Observatory Keycard is a Item bought at the [Observatory](Gizmo's_Observatory) in the [Snowlands](Snowy_Peaks). It is used to get passage between [Snowdrift Station's](Snowdrift_Station_A_&_B) without paying the $2,500 fee. It costs $50,000 from the [Observatory](Gizmo's_Observatory) on the second floor which requires a [Lab Card](Lab_Card) to gain access to. The Key card can be equipped ("covering" the Scuba Tank but in its own slot still) similar to the [Lab Card](Lab_Card).
+The Red Keycard or Observatory Keycard is a Item bought at the [Observatory](Gizmo's_Observatory) in the [Snowlands](Snowlands). It is used to get passage between [Snowdrift Station's](Snowdrift_Station_A_&_B) without paying the $2,500 fee. It costs $50,000 from the [Observatory](Gizmo's_Observatory) on the second floor which requires a [Lab Card](Lab_Card) to gain access to. The Key card can be equipped ("covering" the Scuba Tank but in its own slot still) similar to the [Lab Card](Lab_Card).
 
 ## Attribution
 

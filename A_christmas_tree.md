@@ -10,7 +10,7 @@ This article has been nominated for removal from the wiki. Reason: There are mor
 Remember to check what links here and the page history before deletion. |
 |---|
 
-**_ ==_** The Christmas Tree was a structure in the 2024 Christmas event.
+**_ ==_** [The Christmas](https://ding-ding-projects.github.io/oaklands-wiki/category/Locations/) Tree was a structure in the 2024 Christmas event.
 
 A Chistmas treeevent;Christmas 2024
 

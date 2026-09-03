@@ -14,7 +14,7 @@ _"A staff made of pure rock, moon rock! Control matter around you, levitate item
 
 ### Description
 
-The **Lunar Staff** is a tool that was added in the **2024 Halloween Event** that can be crafted by placing a **[Hardened Moon Rod](Hardened_Moon_Rod)** and a **[Moon Shard](Moon_Shard)** on the altar found at the top of the **[Manor](The_Monstrous_Manor)**. The type of **Moon Shard** used to craft the **Lunar Staff** must be the **Full Moon**. It allows the user to project a medium-sized zone that lets them pick up multiple loose objects similar to the [**Grabby** **Grabber**](Grabby_Grabber) and the [**Grabbiest** **Grabber**](Grabbiest_Grabber).It can hold objects for 5 minutes.
+The **Lunar Staff** is a tool that was added in the **2024 Halloween Event** that can be crafted by placing a **[Hardened Moon Rod](Hardened_Moon_Rod)** and a **[Moon Shard](Moon_Shard)** on the altar found at the top of the **[Manor](The_manor)**. The type of **Moon Shard** used to craft the **Lunar Staff** must be the **Full Moon**. It allows the user to project a medium-sized zone that lets them pick up multiple loose objects similar to the [**Grabby** **Grabber**](Grabby_Grabber) and the [**Grabbiest** **Grabber**](Grabbiest_Grabber).It can hold objects for 5 minutes.
 
 ### Trivia
 

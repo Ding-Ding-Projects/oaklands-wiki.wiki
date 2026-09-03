@@ -15,7 +15,7 @@
 
 ### Description
 
-**Brown Clay** can be found underwater nearby [Finlay Island](Finlay) and [Ferwater Island](Ferwater).
+**Brown Clay** can be found underwater nearby [Finlay Island](Finlay_Island) and [Ferwater Island](Ferwater_Island).
 
 When forged, the name changes from Brown Clay to Brown Bricks.
 

@@ -10,7 +10,7 @@ Entrance to reach the top of flowering meadows
 
 Idk what is this
 
-A giraffe stuck under the bridge connecting [Finlay island](Finlay) and [Ferwater island](Ferwater). There's another giraffe nearby on [Finlay island](Finlay)
+A giraffe stuck under the bridge connecting [Finlay island](Finlay_Island) and [Ferwater island](Ferwater_Island). There's another giraffe nearby on [Finlay island](Finlay_Island)
 
 Somewhere in the [River Caves](River_Caves), there's what seems to be a lab submerged in the water. There are floating chairs, tables, paper and documents. In the back of the lab, there are glass bottles with mysterious blue liquids and the blueprints of the [Grabbiest Grabber](Grabbiest_Grabber) and the [Refined Scooba Tank](Refined_Scooba_Tank).
 

@@ -16,7 +16,7 @@ The following content has been removed from the game or does not exist. |
 
 ### Description
 
-**Familiar Island** (_Unofficial name_) was a tiny mass of land located west of the [Finlay Island](Finlay). **Any** ores and trees that spawned on [Finlay Island](Finlay) could be found at Familliar Island as well. The main landmark of this island was a small washed-up cabin, straight up from the older Typical Developers' title - Woodmill Inc. Touching it will yield a badge called "A Familiar Place".
+**Familiar Island** (_Unofficial name_) was a tiny mass of land located west of the [Finlay Island](Finlay_Island). **Any** ores and trees that spawned on [Finlay Island](Finlay_Island) could be found at Familliar Island as well. The main landmark of this island was a small washed-up cabin, straight up from the older Typical Developers' title - Woodmill Inc. Touching it will yield a badge called "A Familiar Place".
 
 To reach this island, one must locate a hatch on the shore behind the [Lighthouse](Lighthouse) and traverse a long tunnel under the ocean.
 
@@ -24,7 +24,7 @@ This island is no longer in the game after the map destruction event, if you are
 
 ### Appearance
 
-Island mostly consists of a small grass hill and beach all around it. The only noteworthy things here are: a trapdoor acting as the entrance to said island, one of the three [Key](Adurite_Key) pedestals and a washed-up cabin.
+Island mostly consists of a small grass hill and beach all around it. The only noteworthy things here are: a trapdoor acting as the entrance to said island, one of the three [Key](Key) pedestals and a washed-up cabin.
 
 ### Gallery
 

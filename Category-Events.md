@@ -1,6 +1,6 @@
 # Events
 
-16 articles.
+17 articles.
 
 - [2023 Halloween Event](2023_Halloween_Event)
 - [Anniversary Cake](Anniversary_Cake)
@@ -10,6 +10,7 @@
 - [Candy Cane Tree](Candy_Cane_Tree)
 - [Cascade of Chaos](Cascade_of_Chaos)
 - [Cauldron](Cauldron)
+- [Cotton Candy Tree](Cotton_Candy_Tree)
 - [Eggstatic Hop Shop](Eggstatic_Hop_Shop)
 - [Ghoulish Goods](Ghoulish_Goods)
 - [Halloween Balloons](Halloween_Balloons)

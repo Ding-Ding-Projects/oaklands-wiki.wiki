@@ -13,12 +13,12 @@
 2. [Yellow Rock Candy](Yellow_Rock_Candy) (Must be Forged)
 3. [Winter Star](Winter_Star)
 4. [Golden Sleigh Bell](Golden_Sleigh_Bell)
-5. Go to the [Santa's Workshop](Santa's_Workshop)(Placed correctly, it will create a particle effect.) Place the [Winter Star](Winter_Star) on the altar Use Winter Star     Place the [Yellow Rock Candy](Yellow_Rock_Candy) on the altar Use Yellow Rock Candy     Plave the [Golden Sleigh Bell](Golden_Sleigh_Bell) on the altar Use Golden Sleigh Bell     Go to the top floor of [Santa's Workshop](Santa's_Workshop).
-6. Place the [Winter Star](Winter_Star) on the altar Use Winter Star
-7. Place the [Yellow Rock Candy](Yellow_Rock_Candy) on the altar Use Yellow Rock Candy
-8. Plave the [Golden Sleigh Bell](Golden_Sleigh_Bell) on the altar Use Golden Sleigh Bell
+5. Go to the [Santa's Workshop](Santa's_Workshop)(Placed correctly, it will create a particle effect.) Place the [Winter Star](Winter_Star) on the altar Use Winter Star  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Winter_Star.png/)   Place the [Yellow Rock Candy](Yellow_Rock_Candy) on the altar Use Yellow Rock Candy  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Yellow_Rock_Candy.png/)   Plave the [Golden Sleigh Bell](Golden_Sleigh_Bell) on the altar Use Golden Sleigh Bell  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Golden_Sleigh_Bell.png/)   Go to the top floor of [Santa's Workshop](Santa's_Workshop).
+6. Place the [Winter Star](Winter_Star) on the altar Use Winter Star  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Winter_Star.png/)
+7. Place the [Yellow Rock Candy](Yellow_Rock_Candy) on the altar Use Yellow Rock Candy  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Yellow_Rock_Candy.png/)
+8. Plave the [Golden Sleigh Bell](Golden_Sleigh_Bell) on the altar Use Golden Sleigh Bell  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Use_Golden_Sleigh_Bell.png/)
 9. Go to the top floor of [Santa's Workshop](Santa's_Workshop).
-10. Take your Golden Solstice Staff Take Gloden Solstice Staff <span role="img" aria-label="Media not yet archived: Take Gloden Solstice Staff">Take Gloden Solstice Staff</span>
+10. Take your Golden Solstice Staff Take Gloden Solstice Staff <span role="img" aria-label="Media not yet archived: Take Gloden Solstice Staff">Take Gloden Solstice Staff</span>  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Take_Gloden_Solstice_Staff.png/)
 
 ## Attribution
 

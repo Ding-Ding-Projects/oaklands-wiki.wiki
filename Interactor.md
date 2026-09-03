@@ -25,7 +25,7 @@ The Interactor interacts with a neighboring object. While the Interactor itself 
 
 The Interactor will activate a single time whenever the signal level changes, and this behavior may need to be accounted for when using activation devices such as the [Commander](Commander).
 
-Interacting with the size buttons on machines like the [Forge](Industrial_Forge) or [Planker](Steel_Planker) acts as if the player was pushing the button a single time. This means that the Interactor will need to be pulsed multiple times if the user wants to automate selecting a size for their machines.
+Interacting with the size buttons on machines like the [Forge](Industrial_Forge) or [Planker](Metal_Planker) acts as if the player was pushing the button a single time. This means that the Interactor will need to be pulsed multiple times if the user wants to automate selecting a size for their machines.
 
 Conveyors like [Straight Conveyors](Straight_Conveyor) or [Intersection Conveyors](Intersection_Conveyor) can have their directions switched with an interactor. A signal of 5 turns off the conveyor, less than 5 sets the conveyor to the default direction and more than 5 sets the conveyor to reverse. Note that, since interactors activate when the input signal changes, you must use a constant signal to toggle conveyors; a switch or slider will send a constant signal, while a button sends a pulse that then changes back to zero. The slider is the best choice for this as it requires no other logic to set up, while a switch needs 3 number interfaces, 3 relays, and 3 switches.
 

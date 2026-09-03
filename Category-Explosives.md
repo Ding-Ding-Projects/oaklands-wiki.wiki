@@ -1,7 +1,8 @@
 # Explosives
 
-11 articles.
+12 articles.
 
+- [Can of Beans](Can_of_Beans)
 - [Dynamite Stick](Dynamite_Stick)
 - [Dynamite Stick x19](Dynamite_Stick_x19)
 - [Dynamite Stick x3](Dynamite_Stick_x3)

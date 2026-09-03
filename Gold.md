@@ -15,7 +15,7 @@
 
 ### Description
 
-**Gold** can spawn in **[Lightslate](Lightslate)**, **[Beigeslate](Beigeslate)**, **[Darkslate](Darkslate)**, **[Limestone](Limestone)**, **[Blackstone](Blackstone), [Lavaslate](Lavaslate), [Prismarine](Prismarine) and very rarely [Sandstone](Sandstone)** **nodes**.
+**Gold** can spawn in **[Lightslate](Lightslate)**, **[Beigeslate](Beigeslate)**, **[Darkslate](Darkslate)**, **[Limestone](Limestone)**, **[Blackstone](Blackstone), [Lavaslate](Lavaslate), [Prismarine](Prismarine) and very rarely [Sandstone](Sandstone)** **[nodes](https://ding-ding-projects.github.io/oaklands-wiki/category/Ores/)**.
 
 Note: **Gold will not spawn in [Marble](Marble) deposits as of update 1.67.0.**
 
@@ -25,7 +25,7 @@ Putting **Gold** in a **refinery** raises the sell price to **$38/stud**. Puttin
 
 ### Trivia
 
-- During testing, **[Pyrite](Pyrite)** and **Gold** were nearly indistinguishable, as **all** of the **ores** at that time did **not** have special node meshes.
+- During testing, **[Pyrite](Pyrite)** and **Gold** were nearly indistinguishable, as **all** of the **[ores](https://ding-ding-projects.github.io/oaklands-wiki/category/Ores/)** at that time did **not** have special node meshes.
 
 ## Attribution
 

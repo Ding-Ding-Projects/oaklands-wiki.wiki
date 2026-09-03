@@ -17,7 +17,7 @@
 
 hidden and blocked-off areas around the map. A [pillow](Pillow) and [rusty axe](Rusty_Axe) can be found behind Mike, but neither can be interacted with.
 
-The Mines are shrouded in darkness with only a vestigial amount of light coming from the hanging lanterns, so it is recommended that players use the headlights of their car or a [flashlight](Flashlight) while venturing into Mike's Mines. Only [Lightslate](Lightslate), [Darkslate](Darkslate), [Smokeslate](Smokeslate), and [Beigeslate](Beigeslate) nodes can spawn in Mike's Mines. It is more common for certain ore types to spawn in Mike's Mines compared to the [Finlay Grasslands](Finlay), notably [Mythril](Mythril) and [Gold](Gold) nodes.
+The Mines are shrouded in darkness with only a vestigial amount of light coming from the hanging lanterns, so it is recommended that players use the headlights of their car or a [flashlight](Flashlight) while venturing into Mike's Mines. Only [Lightslate](Lightslate), [Darkslate](Darkslate), [Smokeslate](Smokeslate), and [Beigeslate](Beigeslate) nodes can spawn in Mike's Mines. It is more common for certain ore types to spawn in Mike's Mines compared to the [Finlay Grasslands](Finlay_Island), notably [Mythril](Mythril) and [Gold](Gold) nodes.
 
 ### Notable Locations
 
@@ -112,8 +112,8 @@ The following is a comprehensive list of all the stone nodes that spawn in Mike'
 - [Smokeslate](Smokeslate), common rarity, early-game stone, found most often in the Low Mines, but spawns commonly elsewhere.
 - [Darkslate](Darkslate), common rarity, early-game stone, found most often in the Low Mines, but spawns commonly elsewhere.
 
-- [Chalkyslate](Chalkyslate), common rarity, early-game stone, near entrance to Quartz Cave, but also spawns in [Ferwater](Ferwater).
-- [Marble](Marble), common rarity, early-game stone, in Quartz Cave, but spawns in certain areas on Finlay too. If in this cave, it is guaranteed to contain: Rosa Flama Quartz and Quartz. Raw Copper nodes spawning on the wall of Mike's Mines. <span role="img" aria-label="Media not yet archived: Raw Copper nodes spawning on the wall of Mike's Mines.">Raw Copper nodes spawning on the wall of Mike's Mines.</span>   Raw Copper nodes spawning on the wall of Mike's Mines.
+- [Chalkyslate](Chalkyslate), common rarity, early-game stone, near entrance to Quartz Cave, but also spawns in [Ferwater](Ferwater_Island).
+- [Marble](Marble), common rarity, early-game stone, in Quartz Cave, but spawns in certain areas on Finlay too. If in this cave, it is guaranteed to contain: Rosa Flama Quartz and Quartz. Raw Copper nodes spawning on the wall of Mike's Mines. <span role="img" aria-label="Media not yet archived: Raw Copper nodes spawning on the wall of Mike's Mines.">Raw Copper nodes spawning on the wall of Mike's Mines.</span>  [](https://ding-ding-projects.github.io/oaklands-wiki/file/Screenshot_2025-06-09_211007.png/) Raw Copper nodes spawning on the wall of Mike's Mines.
 
 - [Raw Copper](Copper), common rarity, mid-game stone, in Mike’s Mines on walls and ceiling.
 - [Raw Iron](Iron), common rarity, mid-game stone, in Mike’s Mines on walls and ceiling.
@@ -150,7 +150,7 @@ Ores spawn in a particular stone type. Due to an update to the way in which ores
 - [Mythril](Mythril), uncommon rarity, found in [Darkslate](Darkslate) and [Smokeslate](Smokeslate).
 
 - [Quartz](Quartz), common rarity, in [Marble](Marble).
-- [Rosa Quartz](Rosa_Flama_Quartz), common rarity, in [Marble](Marble).
+- [Rosa Quartz](Rose_Quartz), common rarity, in [Marble](Marble).
 
 - [Blue](OpalBlue), [Red](OpalRed), and [Brown Opal](OpalBrown), uncommon rarity, in [Blue](Blue_Clay), [Red](Red_Clay), and [Brown Clay](Brown_Clay) (low spawn rate in normal waters; guaranteed spawn in Desert Oasis and certain areas of the River Caves)
 

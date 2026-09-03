@@ -6,7 +6,7 @@ grUdge is a pink pig-like animal that has a 1 in 777 (0.129%) chance of spawning
 
 ### Trivia
 
-- grUdge is the only non-chocolate related item in the [Box of Chocolates](Box_Of_Chocolates) Rare grUdge from Box Of Chocolate   Rare grUdge from Box Of Chocolate
+- grUdge is the only non-chocolate related item in the [Box of Chocolates](Box_Of_Chocolates) Rare grUdge from Box Of Chocolate  [](https://ding-ding-projects.github.io/oaklands-wiki/file/GrUdge.png/) Rare grUdge from Box Of Chocolate
 
 - There is a hostile mob version of grUdge that spawns in the [Flowering Meadows](Flowering_Meadows), which attacks you and inflicts 75 health units. It drops [?&#160;?&#160;?](%3F_%3F_%3F) after you killed it.
 

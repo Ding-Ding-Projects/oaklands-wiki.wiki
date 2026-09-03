@@ -1,10 +1,11 @@
 # Moai
 
-8 articles.
+9 articles.
 
 - [Classic Moai](Classic_Moai)
 - [Easter Moai](Easter_Moai)
 - [GIGANTIC MOAI](GIGANTIC_MOAI)
+- [GiganticMoai](GiganticMoai)
 - [Growai](Growai)
 - [Lovely Moai](Lovely_Moai)
 - [Moai](Moai)

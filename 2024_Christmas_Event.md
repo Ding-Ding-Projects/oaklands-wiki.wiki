@@ -9,7 +9,7 @@ You can help the Oaklands Wiki by expanding it. |
 
 ### Overview
 
-The **2024 Christmas Event** (aka [Version 1.71.0](Version_1.71.0)) was released on December 1st, 2024. With this update came many new changes, including [Santa's Workshop](Santa's_Workshop), [Auroracrest Axe](Auroracrest_Axe) and [Pickaxe](Auroracrest_Pickaxe), the comeback of [Snowballs](Snowball) and [Stockings](Stocking), and a whole different look at the [Snowlands](Snowy_Peaks).
+The **2024 Christmas Event** (aka [Version 1.71.0](Version_1.71.0)) was released on December 1st, 2024. With this update came many new changes, including [Santa's Workshop](Santa's_Workshop), [Auroracrest Axe](Auroracrest_Axe) and [Pickaxe](Auroracrest_Pickaxe), the comeback of [Snowballs](Snowball) and [Stockings](Stocking), and a whole different look at the [Snowlands](Snowlands).
 
 | Added | Location | Category |
 |---|---|---|

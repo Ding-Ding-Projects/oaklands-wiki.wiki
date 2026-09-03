@@ -6,7 +6,7 @@ A pedstal near rock spirals
 
 **Pedestals** were carried over from the old map and function in the same manner. They are located in 4 places; near [**Alan's** **auto**](Alan's_Auto), near [**Skull rock**](Skull_Rock), near the [**lighthouse**](Lighthouse) (In the Lost Woods), and on the rocky spikes.
 
-The pedestals are used for obtaining both the [**Uncertain Pickaxe**](Uncertain_Pickaxe) and the **[Adurite Key](Adurite_Key).**
+The pedestals are used for obtaining both the [**Uncertain Pickaxe**](Uncertain_Pickaxe) and the **[Adurite Key](Key).**
 
 ## Attribution
 

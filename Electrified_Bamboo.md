@@ -22,7 +22,7 @@ _[Editor's Note: To update: Spawn locations, hardness. Trivia would be nice as w
 
 **Electrified Bamboo** is a variation of [Bamboo](Bamboo) that is created when Bamboo is struck by lightning, either naturally or through the use of a [Copper Axe](Michael's_Copper_Axe).
 
-It can be identified by its bright-red colour and red electricity particles. To refine this material, one must use a **[Metal Sander](Steel_Sander)** and/or **[Steel Planker](Steel_Planker)**.
+It can be identified by its bright-red colour and red electricity particles. To refine this material, one must use a **[Metal Sander](Metal_Sander)** and/or **[Steel Planker](Steel_Planker)**.
 
 ### Locations
 

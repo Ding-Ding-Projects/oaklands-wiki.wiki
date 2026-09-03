@@ -15,13 +15,13 @@
 
 ### Description
 
-**Limestone** is one of the 6 ore-holding nodes that spawn on [Ferwater Island](Ferwater). It only spawns in the Oke desert.
+**Limestone** is one of the 6 ore-holding nodes that spawn on [Ferwater Island](Ferwater_Island). It only spawns in the Oke desert.
 
 Raw limestone uses the new slate texture, and the new concrete texture when forged. It has the same texture and similar color as [sandstone](Sandstone), albeit darker. This can cause confusion for an unexperienced player.
 
 Notably, gold and rose gold have a higher chance to spawn in limestone due to less ores taking their place.
 
-Requires atleast a [Metal Refinery](Steel_Refinery) to process it.
+Requires atleast a [Metal Refinery](Metal_Refinery) to process it.
 
 ###### The chart below displays all possible ores that spawn within this node.
 

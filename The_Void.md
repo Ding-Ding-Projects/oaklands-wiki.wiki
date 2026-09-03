@@ -31,7 +31,7 @@ The Void is home to many hazards. Most prominently, there is a dark ocean at the
 
 #### Darklings
 
-The void is home to many variations of Darklings, they can spawn randomly around the player when they are in the void. They can also be found in large numbers around Shadow Forest. Because of the difficulty to run away from Darklings given their speed (slightly slower then a coil, Light Darklings are faster than a coil) it is recommended to bring weapons or to maneuver in a way to get them to fall into the void water or off a straight edge.
+The void is home to many variations of Darklings, they can spawn randomly around the player when they are in the void. They can also be found in large numbers around Shadow Forest. Because of the difficulty to run away from Darklings given their speed (slightly slower then a coil, Light Darklings are faster than a coil) it is recommended to bring [weapons](https://ding-ding-projects.github.io/oaklands-wiki/category/Tools/) or to maneuver in a way to get them to fall into the void water or off a straight edge.
 
 The following variations of Darklings are present in the void:
 

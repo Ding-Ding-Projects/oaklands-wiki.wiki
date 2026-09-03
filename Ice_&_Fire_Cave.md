@@ -16,7 +16,7 @@ RobloxScreenShot20241110 145243433
 
 ### Trivia
 
-The Console at the back of the cave was the way of opening the bridge to [Ferwater Island](Ferwater) when it was first added to the game.
+The Console at the back of the cave was the way of opening the bridge to [Ferwater Island](Ferwater_Island) when it was first added to the game.
 
 ## Attribution
 

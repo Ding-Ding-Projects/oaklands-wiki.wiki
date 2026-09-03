@@ -1,6 +1,6 @@
 # Removed
 
-19 articles.
+20 articles.
 
 - [Abandoned Mine](Abandoned_Mine)
 - [Acidlands](Acidlands)
@@ -12,6 +12,7 @@
 - [Jer's Junkyard](Jer's_Junkyard)
 - [Old Steel Axe](Old_Steel_Axe)
 - [Ruins](Ruins)
+- [Stone Pickaxe](Stone_Pickaxe)
 - [Trapped](Trapped)
 - [Uncertainty Island](Uncertainty_Island)
 - [Wide Corner Conveyor](Wide_Corner_Conveyor)

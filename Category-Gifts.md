@@ -1,9 +1,10 @@
 # Gifts
 
-23 articles.
+26 articles.
 
 - [Friendly gift of Friendliness](Friendly_gift_of_Friendliness)
 - [Gift of Alpha Uncertainty](Gift_of_Alpha_Uncertainty)
+- [Gift Of Alpha Uncertainty](Gift_Of_Alpha_Uncertainty~1761)
 - [Gift of Anomaly](Gift_of_Anomaly)
 - [Gift of Chestnut](Gift_of_Chestnut)
 - [Gift of Christmas](Gift_of_Christmas)
@@ -16,6 +17,7 @@
 - [Gift of Extreme Wealth](Gift_of_Extreme_Wealth)
 - [Gift of Greeb](Gift_of_Greeb)
 - [Gift of Lacking Bacon](Gift_of_Lacking_Bacon)
+- [Gift of Laking Bacon](Gift_of_Laking_Bacon)
 - [Gift of Melancholic Memories](Gift_of_Melancholic_Memories)
 - [Gift of Membri](Gift_of_Membri)
 - [Gift of Missed Opportunity](Gift_of_Missed_Opportunity)
@@ -23,6 +25,7 @@
 - [Gift of Science](Gift_of_Science)
 - [Gift of Tall](Gift_of_Tall)
 - [Gift of Universal Surfaces](Gift_of_Universal_Surfaces)
+- [Gift Of Universal Surfaces](Gift_Of_Universal_Surfaces~1762)
 - [Gift-o Lantern](Gift-o_Lantern)
 - [Giftabat](Giftabat)
 

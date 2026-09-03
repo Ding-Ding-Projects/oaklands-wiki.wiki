@@ -23,7 +23,7 @@ The **Sticky Bomb** is a special explosive sold exclusively at the [River Shop](
 
 ### Details
 
-The Sticky Bomb, unlike any other explosive, can be picked up and treated like a tool that the player can hold in their inventory. While equipped, the user can throw it, which will cause it to stick to the first surface it impacts. On the ground, it can still be ignited as if it were any other explosive.
+The Sticky Bomb, unlike any other explosive, can be picked up and treated like a [tool](https://ding-ding-projects.github.io/oaklands-wiki/category/Tools/) that the player can hold in their inventory. While equipped, the user can throw it, which will cause it to stick to the first surface it impacts. On the ground, it can still be ignited as if it were any other explosive.
 
 Regardless of the method of activation, the Sticky Bomb explodes like a regular [Small Bomb](Small_Bomb).
 

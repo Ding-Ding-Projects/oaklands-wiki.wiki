@@ -24,7 +24,7 @@ Unlike many other stone types, Blue Stone has no ores that spawn inside of it.
 
 - During pre-release, Blue Stone would spawn with nuggets of snow inside, that when forged, would yield the same material as [Snowtree](Snow_Tree). Refining it would result in a lighter shade of ice.
 - Blue Ice was one of the first rock types ever added to the game, initially made for the QA testing team to celebrate Christmas 2022 and build snow themed bases.
-- Two Blue Ice filled schematics could be briefly seen in the first trailer&#91;1&#93; of Oaklands. The material would release to the public only during the 2023 Christmas update with the addition of [Snowlands](Snowy_Peaks).
+- Two Blue Ice filled schematics could be briefly seen in the first trailer&#91;1&#93; of Oaklands. The material would release to the public only during the 2023 Christmas update with the addition of [Snowlands](Snowlands).
 
 1. ↑ [https://www.youtube.com/watch?v=UzDP_6s95GQ&amp;t=115s&amp;pp=ygUQb2FrbGFuZHMgdHJhaWxlcg%3D%3D](https://www.youtube.com/watch?v=UzDP_6s95GQ&t=115s&pp=ygUQb2FrbGFuZHMgdHJhaWxlcg%3D%3D)
 

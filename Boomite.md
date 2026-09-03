@@ -12,7 +12,7 @@
 
 ### Description
 
-**Boomite** is a common ore found on [Ferwater Island](Ferwater) in a specific cave found in the desert. It can only spawn in [Terracotta](Terracotta) nodes within the cave. Boomite appears as a dark blue crystal with blue smoke emanating on the node, but as soon as the player mines the piece off, it will turn a bright orange, with orange light and sparking particles emitting from it, along with a hissing sound similar to lighting an explosive.
+**Boomite** is a common ore found on [Ferwater Island](Ferwater_Island) in a specific cave found in the desert. It can only spawn in [Terracotta](Terracotta) nodes within the cave. Boomite appears as a dark blue crystal with blue smoke emanating on the node, but as soon as the player mines the piece off, it will turn a bright orange, with orange light and sparking particles emitting from it, along with a hissing sound similar to lighting an explosive.
 
 About 10 minutes after it's mined, Boomite will explode, causing nearby players to take damage, moving objects, and the ore itself to disappear (does not damage walls of rocks).
 

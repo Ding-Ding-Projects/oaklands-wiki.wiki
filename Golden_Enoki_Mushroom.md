@@ -16,7 +16,7 @@ _"Gold Enoki mushrooms are vibrant, golden-hued fungi with a delicate flavor and
 
 ### Overview
 
-The **Golden** **Enoki Mushroom** can be found in the same cave as [Sapphire](Sapphire) in the [Snowlands](Snowy_Peaks). It sells for $560 raw and $1,400 in a dye jar.
+The **Golden** **Enoki Mushroom** can be found in the same cave as [Sapphire](Sapphire) in the [Snowlands](Snowlands). It sells for $560 raw and $1,400 in a dye jar.
 
 It's a significantly rarer version of the [Enoki Mushroom](Enoki_Mushroom).
 

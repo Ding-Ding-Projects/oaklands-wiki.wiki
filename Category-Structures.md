@@ -1,6 +1,6 @@
 # Structures
 
-44 articles.
+47 articles.
 
 - [Alignment Conveyor](Alignment_Conveyor)
 - [Anniversary Balloons](Anniversary_Balloons)
@@ -25,6 +25,9 @@
 - [Industrial Sander](Industrial_Sander)
 - [Intersection Conveyor](Intersection_Conveyor)
 - [Metal Forge](Metal_Forge)
+- [Metal Planker](Metal_Planker)
+- [Metal Refinery](Metal_Refinery)
+- [Metal Sander](Metal_Sander)
 - [Neon Light](Neon_Light)
 - [Neon Tube](Neon_Tube)
 - [Painting](Painting)

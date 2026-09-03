@@ -16,7 +16,7 @@ You can help the Oaklands Wiki by expanding it. |
 
 _"LabCard_description"_
 
-The **Lab Card** is an item that is obtained as part of the Hidden Vials quest in the [Snowy Peaks](Snowy_Peaks).
+The **Lab Card** is an item that is obtained as part of the Hidden Vials quest in the [Snowy Peaks](Snowlands).
 
 ### Description
 
@@ -28,7 +28,7 @@ The barcode is a reference to a [red herring](https://en.wikipedia.org/wiki/Red_
 
 ### Obtaining
 
-Obtaining the Lab Card requires the player to get into the [Snowy Peaks](Snowy_Peaks). They must find the [Lab](Lab), and speak to to the [Unknown Person](Unknown_Person) within the lab.
+Obtaining the Lab Card requires the player to get into the [Snowy Peaks](Snowlands). They must find the [Lab](Lab), and speak to to the [Unknown Person](Unknown_Person) within the lab.
 
 They must then find _five_ separate vials within the Snowy Peaks, and return them to the Unknown Person, who will give them the Lab Card in return for the vials. These vials can be collected in any order the player desires, as long as they are all returned to the Unknown Person at the same time.
 

@@ -17,7 +17,7 @@
 - Items outputted of refineries / forges / plankers now have a 3 second cooldown before they can go back into their same machine. We had to do this to prevent materials getting stuck repeatedly processing in the same machine. This took years to fix, isn't that crazy?
 - So, when we revamped the slot selection screen, we forgot to add back the menu that showed your slot was outdated... This is fixed! No more risks involving joining really old servers and losing content that doesn't exist yet!
 - The property selection screen now has helpful keybinds to quickly navigate through the menu. You can press E to select a property, or press A and D to switch through the options. So easy!
-- The snow particles in the [ice biome](Snowy_Peaks) have been redone to hopefully be better. It's been very hard to get these looking good!
+- The snow particles in the [ice biome](Snowlands) have been redone to hopefully be better. It's been very hard to get these looking good!
 
 #### Notes:
 

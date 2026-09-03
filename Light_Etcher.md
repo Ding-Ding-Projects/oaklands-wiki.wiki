@@ -17,7 +17,7 @@ _"This axe is wielded by only the strongest darklings, its purpose is to eradica
 
 ### Description
 
-Not to be confused with the [Shadow Etcher](Shadow_Etcher), the Light Etcher is a black and white axe rarely dropped from [Light Axe Darklings](The_Void) in [The Void](The_Void). It has the special ability of doing considerably more damage to the rarely spawning [Heavenly Tree](Heavenly_Tree).
+Not to be confused with the [Shadow Etcher](Shadow_Etcher), the Light Etcher is a black and white axe rarely dropped from [Light Axe Darklings](The_Void) in [The Void](The_Void). It has the special ability of doing considerably more damage to the rarely spawning [Heavenly Tree](Heavenly_trees).
 
 Like the [Shadow Etcher](Shadow_Etcher), the Light Etcher also has a drop rate of 2%, though the lower spawn rate of Light Axe Darklings can make obtaining the axe particularly challenging.
 

@@ -1,11 +1,12 @@
 # Classic resources
 
-6 articles.
+7 articles.
 
 - [Classic Cactus](Classic_Cactus)
 - [Classic Purple Cactus](Classic_Purple_Cactus)
 - [Classic Sand](Classic_Sand)
 - [Ore](Ore)
+- [Oreable](Oreable)
 - [Stone](Stone)
 - [Tree](Tree)
 

@@ -1,7 +1,8 @@
 # Mushrooms
 
-2 articles.
+3 articles.
 
+- [Blue mushroom](Blue_mushroom)
 - [Bluepinkgill Mushroom](Bluepinkgill_Mushroom)
 - [Luminescent Mushroom](Luminescent_Mushroom)
 

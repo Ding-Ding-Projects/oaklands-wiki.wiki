@@ -1,12 +1,14 @@
 # Logic Gates
 
-7 articles.
+9 articles.
 
 - [AND Gate](AND_Gate)
 - [Binary Input](Binary_Input)
+- [BITINComponent](BITINComponent)
 - [Greater Than Gate](Greater_Than_Gate)
 - [NOT Gate](NOT_Gate)
 - [OR Gate](OR_Gate)
+- [XAND Component](XAND_Component)
 - [XAND Gate](XAND_Gate)
 - [XOR Gate](XOR_Gate)
 

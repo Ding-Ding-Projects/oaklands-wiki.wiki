@@ -17,7 +17,7 @@
 
 The Classic Cactus is the classic version of the [Cactus](Cactus) and can be found around the desert area of the [Classic Biome](Classic_Biome).
 
-It was added in 1.29.0 when Oaklands hit 5 million visits. It was added back in version 1.57.0 when Oaklands hit 15 million visits. It returned again indefinitely upon the second anniversary party in a dedicated classic area off the shore of [Ferwater Island](Ferwater).
+It was added in 1.29.0 when Oaklands hit 5 million visits. It was added back in version 1.57.0 when Oaklands hit 15 million visits. It returned again indefinitely upon the second anniversary party in a dedicated classic area off the shore of [Ferwater Island](Ferwater_Island).
 
 ## Attribution
 

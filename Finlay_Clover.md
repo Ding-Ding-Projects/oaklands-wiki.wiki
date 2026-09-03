@@ -15,7 +15,7 @@
 | **Status** | Obtainable |
 
 The **Finlay Clover** was formerly a limited time tree that only spawned during the Saint Patrick's Day event. However, it now is permanently obtainable, though, in scarcer quantity except during the event.   
-The clover, as its name indicates, is a massive four-leaf clover that only spawns in [Finlay](Finlay).
+The clover, as its name indicates, is a massive four-leaf clover that only spawns in [Finlay](Finlay_Island).
 
 ### Description
 

@@ -26,7 +26,7 @@ Reason: This item is exclusive to Developers. |
 
 ### Description
 
-**The Admin Pickaxe** is an admin tool obtainable only by using a Spawn Menu. Like the name implies, it's a tool used for ease of testing for mining. It has maxed out stats, capable of one-shotting most ore veins in the game, having no charge and 50 studs of range.
+**The Admin Pickaxe** is an admin [tool](https://ding-ding-projects.github.io/oaklands-wiki/category/Tools/) obtainable only by using a Spawn Menu. Like the name implies, it's a tool used for ease of testing for mining. It has maxed out stats, capable of one-shotting most ore veins in the game, having no charge and 50 studs of range.
 
 ### Appearance
 

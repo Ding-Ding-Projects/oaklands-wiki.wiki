@@ -10,7 +10,7 @@
 | **Function** | Use to craft the Celestial Hammer, Heavenly Pollaxe, Lunar Staff, Astral Saw, Crater Chisel, Eclipse Crossbow, and Starlight Sickle. |
 | **Version Added** | 1.68.0 |
 
-The hardened Moon Rod is a rod obtained in the [The Monstrous Manor](The_Monstrous_Manor) on top of the hill near [The Oak Depot](The_Oak_Depot). It can be purchased for 10,250 [Candy](Candy). The Hardened Moon Rod is located on the second floor, on the lap of one of the mannequins at the couch and chairs. It can be used to craft the 3 Tools from the 2024 halloween event and the 7 tools from the 2025 Halloween event
+The hardened Moon Rod is a rod obtained in the [The Monstrous Manor](The_Monstrous_Manor) on top of the hill near [The Oak Depot](The_Oak_Depot). It can be purchased for 10,250 [Candy](Candy). The Hardened Moon Rod is located on the second floor, on the lap of one of the mannequins at the couch and chairs. It can be used to craft the 3 [Tools](https://ding-ding-projects.github.io/oaklands-wiki/category/Tools/) from the 2024 halloween event and the 7 tools from the 2025 Halloween event
 
 | Moon Shard | Result |
 |---|---|

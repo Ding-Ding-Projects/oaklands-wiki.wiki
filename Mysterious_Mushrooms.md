@@ -21,7 +21,7 @@ Mysterious Mushrooms are a type of [Mushroom](Mushrooms) found in [Uncertainty C
 
 When a player is hit by a Mysterious Mushroom's projectile, the player is launched upwards. This allows the player to reach the anti-gravity zone, where the player can cut Mysterious Mushrooms down from the cave ceiling. While in the anti-gravity zone, the player can "swim" or float in the air.
 
-Mysterious Mushroom wood can take 3 to 4 hits using the [Tall Refined Axe](Refined_Axe). Depending on the size, the mushroom can yield anywhere from $2,000 upward to $6,000. With recent update (as of the date of this edit), every tree can have various size, and Mysterious Mushroom's cap can get to $9,000 a cap at rare chance (!)
+Mysterious Mushroom wood can take 3 to 4 hits using the [Tall Refined Axe](Tall_Refined_Axe). Depending on the size, the mushroom can yield anywhere from $2,000 upward to $6,000. With recent update (as of the date of this edit), every tree can have various size, and Mysterious Mushroom's cap can get to $9,000 a cap at rare chance (!)
 
 #### Quest Information
 

@@ -24,7 +24,7 @@ It has a 3/500 or 0.6% chance of spawning.
 
 ### Obtaining
 
-To obtain Fungioviolet, players must mine the Fungoidite node with a pickaxe.
+To obtain Fungioviolet, players must mine the Fungoidite node with a [pickaxe](https://ding-ding-projects.github.io/oaklands-wiki/category/Tools/).
 
 ### Trivia
 

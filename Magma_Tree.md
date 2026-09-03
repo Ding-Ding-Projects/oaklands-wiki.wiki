@@ -15,7 +15,7 @@
 
 ### Description
 
-The **Magma** tree is a fiery tree that grows in the [Magma Caves](Magma_Caves), located in the lower section of [Mike's Mines](Mike's_Mines). Like [Plek](Plek) or [Mysterious Mushrooms](Mysterious_Mushrooms), Magma trees are incredibly valuable due to how difficult it is to obtain, requiring the successful navigation of the precarious and deadly Magma Caves.
+The **Magma** tree is a fiery tree that grows in the [Magma Caves](Magma_Cave), located in the lower section of [Mike's Mines](Mike's_Mines). Like [Plek](Plek) or [Mysterious Mushrooms](Mysterious_Mushrooms), Magma trees are incredibly valuable due to how difficult it is to obtain, requiring the successful navigation of the precarious and deadly Magma Caves.
 
 It can be identified by its irregularly shaped burnt black trunk and glowing neon orange leaves.
 

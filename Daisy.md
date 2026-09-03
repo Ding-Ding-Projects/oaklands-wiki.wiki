@@ -14,7 +14,7 @@ _"Daisies are cheerful flowers with white petals and a bright yellow center."_
 
 ### Description
 
-The **Daisy** are sellable common flowers, that can be found in the [**Finlay**](Finlay) regions. It can be sold to [**Jer Junkman**](Jer_Junkman) for 75$ per daisy. It can be turned into Dye by using a **[Press Machine](Press_Machine)**.
+The **Daisy** are sellable common flowers, that can be found in the [**Finlay**](Finlay_Island) regions. It can be sold to [**Jer Junkman**](Jer_Junkman) for 75$ per daisy. It can be turned into Dye by using a **[Press Machine](Press_Machine)**.
 
 When put into a [Composter](Composter), the fill level increases by ~2.11% per flower.
 

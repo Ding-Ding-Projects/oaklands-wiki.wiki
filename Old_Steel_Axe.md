@@ -23,7 +23,7 @@ Reason: All Steel Axes have been replaced by the Tall Steel Axe. |
 
 ### Description
 
-**Steel Axe** (_Usually called Short Steel Axe_) was once an axe sold at [The Oak Depot](The_Oak_Depot). It's a weaker and smaller version of the [Tall Steel Axe](Steel_Axe), and was sold next to it. The reason why it was removed, is probably due to the fact that there was too small of a difference between the two.
+**Steel Axe** (_Usually called Short Steel Axe_) was once an axe sold at [The Oak Depot](The_Oak_Depot). It's a weaker and smaller version of the [Tall Steel Axe](Tall_Steel_Axe), and was sold next to it. The reason why it was removed, is probably due to the fact that there was too small of a difference between the two.
 
 ### Appearance
 

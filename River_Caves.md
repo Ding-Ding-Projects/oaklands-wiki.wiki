@@ -23,7 +23,7 @@ You can help the Oaklands Wiki by updating it. |
 
 ### Description
 
-The **River Caves** are between [Ferwater](Ferwater) and [Finlay](Finlay). They are characterized by its thick fog. Along with the other River biomes, it is accessible via explodable walls right after the curved bridge leading to another section of [Finlay Island](Finlay) or also accessible via big waterfall to the right of the [Bridge](Bridge) that leads to [Ferwater Island](Ferwater).
+The **River Caves** are between [Ferwater](Ferwater_Island) and [Finlay](Finlay_Island). They are characterized by its thick fog. Along with the other River biomes, it is accessible via explodable walls right after the curved bridge leading to another section of [Finlay Island](Finlay_Island) or also accessible via big waterfall to the right of the [Bridge](Bridge) that leads to [Ferwater Island](Ferwater_Island).
 
 There is a [Lab](Lab) , a [River Shop](River_Shop) and a possible [Pirate Boat](Pirate_Boat) spawn.
 

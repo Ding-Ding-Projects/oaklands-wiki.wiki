@@ -21,11 +21,11 @@
 
 This stone is one of the darker variants found within Oaklands. It is a dark stone-grey colour. It can be sold or used to build by filling [blueprints](Blueprint) and [schematics](Schematics).
 
-They spawn on both islands ([Finlay](Finlay) and [Ferwater](Ferwater)) and on the smaller adjacent islands off the coast of them. Most commonly, they can be found within the Farlands. Like the other common stones, these nodes come in large variety of sizes. These nodes mostly spawn in a medium range of sizes.
+They spawn on both islands ([Finlay](Finlay_Island) and [Ferwater](Ferwater_Island)) and on the smaller adjacent islands off the coast of them. Most commonly, they can be found within the Farlands. Like the other common stones, these nodes come in large variety of sizes. These nodes mostly spawn in a medium range of sizes.
 
 ### Obtaining
 
-To obtain Darkslate, players must mine it with a pickaxe. Once a node is located, hit the rocks with a pickaxe until they break off of the node. Players can then pick up and transport the rock to sell it or to store at their base.
+To obtain Darkslate, players must mine it with a [pickaxe](https://ding-ding-projects.github.io/oaklands-wiki/category/Tools/). Once a node is located, hit the rocks with a pickaxe until they break off of the node. Players can then pick up and transport the rock to sell it or to store at their base.
 
 ### Ore Spawning
 

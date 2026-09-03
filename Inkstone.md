@@ -15,7 +15,7 @@
 
 ### Description
 
-**Inkstone** (or ink) is a common ore found on [Finlay island](Finlay) and the second island, [Ferwater](Ferwater). Inkstone ore can spawn in [Beigeslate](Beigeslate), [Lightslate](Lightslate), [Grimestone](Grimestone), [Limestone](Limestone), [Chalkyslate](Chalkyslate) and [Prismarine](Prismarine) nodes. The ore is glossy black spheres with two cone like drips coming off the bottom. The refined ore is black with a glossy foil surface and the forged ore is black with a sandy texture.
+**Inkstone** (or ink) is a common ore found on [Finlay island](Finlay_Island) and the second island, [Ferwater](Ferwater_Island). Inkstone ore can spawn in [Beigeslate](Beigeslate), [Lightslate](Lightslate), [Grimestone](Grimestone), [Limestone](Limestone), [Chalkyslate](Chalkyslate) and [Prismarine](Prismarine) nodes. The ore is glossy black spheres with two cone like drips coming off the bottom. The refined ore is black with a glossy foil surface and the forged ore is black with a sandy texture.
 
 If refined or forged **Inkstone** comes into contact with a projectile from a [Mysterious Mushroom](Mysterious_Mushrooms), the **Inkstone** will transform into [?&#160;?&#160;?](%3F_%3F_%3F).
 

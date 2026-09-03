@@ -7,7 +7,7 @@
 #### Added:
 
 - Added Christmas decorations around the map
-- Added a brand new permanent [snow biome](Snowy_Peaks)
+- Added a brand new permanent [snow biome](Snowlands)
 - Added [candy canes](Candy_Cane), [christmas wreaths](Christmas_Wreath), [stockings](Stocking), and more to [The Oak Depot](The_Oak_Depot)!
 - Added 12 brand new limited time gifts. These gifts will be openable and disappear on Christmas!
 - Added brand new 'santa meteor' for a limited time

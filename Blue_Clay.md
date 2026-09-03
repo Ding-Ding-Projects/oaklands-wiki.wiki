@@ -14,7 +14,7 @@
 
 ### Description
 
-**Blue Clay** can be found underwater nearby [Finlay Island](Finlay) and [Ferwater Island](Ferwater).
+**Blue Clay** can be found underwater nearby [Finlay Island](Finlay_Island) and [Ferwater Island](Ferwater_Island).
 
 When forged, the name changes from Blue Clay to Blue Bricks.
 

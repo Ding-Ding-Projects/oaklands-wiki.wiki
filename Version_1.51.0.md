@@ -6,7 +6,7 @@
 
 #### Added:
 
-- Introducing the [River](River_Caves): an entirely new area to explore! You can access it from the [logic area](Alan's_AutoLogistics), [desert area](Ferwater), or [toxic area](Acidlands). Be sure to bring a few explosives!
+- Introducing the [River](River_Caves): an entirely new area to explore! You can access it from the [logic area](Alan's_AutoLogistics), [desert area](Ferwater_Island), or [toxic area](Acidlands). Be sure to bring a few explosives!
 - [A new store](River_Shop) to find... however, it takes a weird form of currency!
 - New wacky items, one might give you food poisoning, the other.. is a mystery
 - Added [the sticky bomb](Sticky_bomb), don't accidentally get it stuck on your hand!

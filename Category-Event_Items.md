@@ -1,6 +1,6 @@
 # Event Items
 
-52 articles.
+54 articles.
 
 - [Anniversary Cake](Anniversary_Cake)
 - [Big Candle](Big_Candle)
@@ -26,6 +26,7 @@
 - [Gift of Extreme Wealth](Gift_of_Extreme_Wealth)
 - [Gift of Greeb](Gift_of_Greeb)
 - [Gift of Lacking Bacon](Gift_of_Lacking_Bacon)
+- [Gift of Laking Bacon](Gift_of_Laking_Bacon)
 - [Gift of Membri](Gift_of_Membri)
 - [Gift of Missed Opportunity](Gift_of_Missed_Opportunity)
 - [Gift of Oinky Poinky](Gift_of_Oinky_Poinky)
@@ -40,6 +41,7 @@
 - [Hot Cocoa](Hot_Cocoa)
 - [Lil Viridan](Lil_Viridan)
 - [Lucky Clover](Lucky_Clover)
+- [Menorach](Menorach)
 - [Menorah](Menorah)
 - [Party Hat](Party_Hat)
 - [Pumpkin](Pumpkin)

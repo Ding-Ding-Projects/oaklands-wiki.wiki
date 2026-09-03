@@ -10,7 +10,7 @@
 
 ### Introduction
 
-The **Duck Shrine** is a small cave with an underwater entrance. The shrine contains a pedestal of which to place an item, and two duck statues to either side. Before use, the Duck Shrine has a green glow with particles floating around the air nearby. The entrance is located to the right of the short arch bridge between the _Taiga_ and the _Grasslands_ in [Finlay Island](Finlay).
+The **Duck Shrine** is a small cave with an underwater entrance. The shrine contains a pedestal of which to place an item, and two duck statues to either side. Before use, the Duck Shrine has a green glow with particles floating around the air nearby. The entrance is located to the right of the short arch bridge between the _Taiga_ and the _Grasslands_ in [Finlay Island](Finlay_Island).
 
 To access the entrance, players must swim through the water to the hole and emerge at the duck shrine. Players will need to bring the [Baby Ducky](Baby_Ducky) along in order to receive the Adult Ducky.
 

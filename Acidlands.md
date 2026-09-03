@@ -4,7 +4,7 @@
 
 Description
 
-The **Acidlands** is a secondary location on the Oaklands map, off the coast of [Finlay.](Finlay) It is characterized by its green hues and its expansive acidic waters. It is accessible behind an explodable wall, requiring 3 [Small Bombs](Small_Bomb) (or 1 TNT barrel) to break through.
+The **Acidlands** is a secondary location on the Oaklands map, off the coast of [Finlay.](Finlay_Island) It is characterized by its green hues and its expansive acidic waters. It is accessible behind an explodable wall, requiring 3 [Small Bombs](Small_Bomb) (or 1 TNT barrel) to break through.
 
 - The Acidlands has two entrances:
 
@@ -40,7 +40,7 @@ Note that other more common ores, like [Inkstone](Inkstone) and [Iron](Iron), ca
 
 ### Secret Quests
 
-The Acidlands also contains the main Pedestal for both the [Uncertain Pickaxe](Uncertain_Pickaxe) and [Adurite Key](Adurite_Key) quests. The entrance to the pedestal is slightly obfuscated - it is accessible by walking/driving across a stone bridge similar to the stone spires.
+The Acidlands also contains the main Pedestal for both the [Uncertain Pickaxe](Uncertain_Pickaxe) and [Adurite Key](Key) quests. The entrance to the pedestal is slightly obfuscated - it is accessible by walking/driving across a stone bridge similar to the stone spires.
 
 ### Gallery
 

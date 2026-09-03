@@ -31,7 +31,7 @@ Blade is gray in color with the default legacy rust material applied to it. Hand
 ### Trivia
 
 - Initially, player started off with a [Wooden Axe](Wooden_Axe) and a [Rusty Putter](Rusty_Putter). Only after the 1.27.0 update, new players would start with a set of a [Rusty Axe](Rusty_Axe) and a **Rusty Saw**
-- In early pre-release, players could buy a [Wooden Saw](Wooden_Saw), alongside other "starter" tools. These being: [Wooden Chisel](Wooden_Chisel), [Stone Pickaxe](Wooden_Pickaxe) and [Wooden Axe](Wooden_Axe). Only the latter would ever see the release.
+- In early pre-release, players could buy a [Wooden Saw](Wooden_Saw), alongside other "starter" tools. These being: [Wooden Chisel](Wooden_Chisel), [Stone Pickaxe](Stone_Pickaxe) and [Wooden Axe](Wooden_Axe). Only the latter would ever see the release.
 
 ## Attribution
 

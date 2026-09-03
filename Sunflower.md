@@ -14,7 +14,7 @@ _"Sunflowers are bold, sunny flowers with large, yellow petals and a dark center
 
 ### Description
 
-The **Sunflower** are sellable common flowers, that can be found in the **[Ferwater](Ferwater)** regions. It can be sold to [**Jer Junkman**](Jer_Junkman) for 100$ per Sunflower. It can be turned into Dye by using a **[Press Machine](Press_Machine)**.
+The **Sunflower** are sellable common flowers, that can be found in the **[Ferwater](Ferwater_Island)** regions. It can be sold to [**Jer Junkman**](Jer_Junkman) for 100$ per Sunflower. It can be turned into Dye by using a **[Press Machine](Press_Machine)**.
 
 When put into a [Composter](Composter), the fill level increases by ~15.65% per flower.
 

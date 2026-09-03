@@ -1,6 +1,6 @@
 # Fruits
 
-17 articles.
+19 articles.
 
 - [Apple](Apple)
 - [Banana](Banana)
@@ -10,9 +10,11 @@
 - [Dragonfruit](Dragonfruit)
 - [Enoki Mushroom](Enoki_Mushroom)
 - [Fruits](Fruits)
+- [Golden apple](Golden_apple~2765)
 - [Golden Apple](Golden_Apple)
 - [Golden Enoki Mushroom](Golden_Enoki_Mushroom)
 - [Grapes](Grapes)
+- [Jams](Jams)
 - [Kiwi](Kiwi)
 - [Lemon](Lemon)
 - [Orange](Orange)

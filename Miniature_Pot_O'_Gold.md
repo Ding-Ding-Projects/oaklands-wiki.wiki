@@ -12,7 +12,7 @@
 
 _"Woo!! Gold for everyone! Yay!"_
 
-Miniature Pot o`Gold is small version of pot with gold that spawns in world on spring events 2024. In shop "[Lucky Bargains](Lucky_Bargains)" it costs 1000$. Doesn`t have any function, just decor.
+Miniature Pot o`Gold is small version of pot with gold that spawns in world on [spring events 2024](https://ding-ding-projects.github.io/oaklands-wiki/category/Events/). In shop "[Lucky Bargains](Lacky_Bargains)" it costs 1000$. Doesn`t have any function, just decor.
 
 ## Attribution
 

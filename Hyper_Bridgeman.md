@@ -15,7 +15,7 @@
 
 He has been moved to the [Bridge Brothers Hideout](Bridge_Brothers_Hideout) secret room behind the waterfall.
 
-**Hyper Bridgeman**, the first operator of the bridge from [Finlay Island](Finlay) to [Ferwater Island](Ferwater). He screams as he talks and needs your help putting down the bridge he watches over and manages.
+**Hyper Bridgeman**, the first operator of the bridge from [Finlay Island](Finlay_Island) to [Ferwater Island](Ferwater_Island). He screams as he talks and needs your help putting down the bridge he watches over and manages.
 
 ### Trivia
 

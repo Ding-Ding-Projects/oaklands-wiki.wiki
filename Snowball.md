@@ -16,7 +16,7 @@
 
 ### Description
 
-**Snowball** is a previously unreleased tool that was first featured in the [first Oaklands trailer](https://www.youtube.com/watch?v=UzDP_6s95GQ). For 5 days before Christmas, the testing place map was covered in snow, and playtesters could find little lumps on the ground, that when interacted, would yield a **Snowball**. It did not have any functionality. However, during the [2024 Christmas Event](https://oaklands.fandom.com/wiki/Category:Events), it came back in the form of berries that grew on bushes. It could be sold for 125 snowflakes or be grabbed and moved as an item. It remains in the [Snowy Peaks/Snowlands](Snowy_Peaks) region.
+**Snowball** is a previously unreleased tool that was first featured in the [first Oaklands trailer](https://www.youtube.com/watch?v=UzDP_6s95GQ). For 5 days before Christmas, the testing place map was covered in snow, and playtesters could find little lumps on the ground, that when interacted, would yield a **Snowball**. It did not have any functionality. However, during the [2024 Christmas Event](https://oaklands.fandom.com/wiki/Category:Events), it came back in the form of berries that grew on bushes. It could be sold for 125 snowflakes or be grabbed and moved as an item. It remains in the [Snowy Peaks/Snowlands](Snowlands) region.
 
 ### Trivia
 

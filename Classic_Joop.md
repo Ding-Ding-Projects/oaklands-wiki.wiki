@@ -15,7 +15,7 @@ _"A portal from above sent this mysterious joop down to this store. So powerful,
 
 ### Description
 
-The **Classic joop** is a Vehicle that can be purchased in the [Classic shop](Classic_Store) for $86,000.
+The **Classic joop** is a [Vehicle](https://ding-ding-projects.github.io/oaklands-wiki/category/Vehicles/) that can be purchased in the [Classic shop](Classic_Store) for $86,000.
 
 The Classic Joop was added in the [15m update](Update_Log). It has 4 seats with a top speed of 100 studs/s. This vehicle has a small place for items at the back.
 

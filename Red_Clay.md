@@ -14,7 +14,7 @@
 
 ### Description
 
-**Red Clay** can be found underwater nearby [Finlay Island](Finlay) and [Ferwater Island](Ferwater).
+**Red Clay** can be found underwater nearby [Finlay Island](Finlay_Island) and [Ferwater Island](Ferwater_Island).
 
 When forged, the name changes from Red Clay to Red Bricks.
 

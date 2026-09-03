@@ -38,7 +38,7 @@ This page contains all the changes made in **Version 1.40.0**.
 - Competition trophies have a useless refresh button
 - Vehicle buttons display a broken inspect interaction
 - [Borderless Conveyor](Borderless_Conveyor) no-longer has collision on the sides
-- [Metal Planker](Steel_Planker) behavior now consistent with other rnachines. (You can run material through again)
+- [Metal Planker](Metal_Planker) behavior now consistent with other rnachines. (You can run material through again)
 - Revamped [Elevators](Elevator), they now use rods as appose (sic) to servos
 - Balloons are now draggable!
 - Removed collision frome (sic) ropes at the mine entrance

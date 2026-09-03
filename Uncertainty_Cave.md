@@ -19,7 +19,7 @@ You can help the Oaklands Wiki by updating it. |
 
 ### Description
 
-The **Uncertainty Cave** is a speciality cave located at the bottom of [Ferwater Island](Ferwater)'s desertlands' fissure. To navigate to the cave, players must go through the Oke Caves, the caves of the desertlands, into the canyon. It is best to be careful as the [Boomite](Boomite) Caves are also connected to the Oke Caves. Another way to access the cave is to drive off into the fissure and flip the vehicle once landed, granted there are no trailers.
+The **Uncertainty Cave** is a speciality cave located at the bottom of [Ferwater Island](Ferwater_Island)'s desertlands' fissure. To navigate to the cave, players must go through the Oke Caves, the caves of the desertlands, into the canyon. It is best to be careful as the [Boomite](Boomite) Caves are also connected to the Oke Caves. Another way to access the cave is to drive off into the fissure and flip the vehicle once landed, granted there are no trailers.
 
 The Uncertainty Cave is characterized by a deep purple fog and lightly-colored lavender sands. The cave is expansive with high ceilings and multiple levels within the same cavern.
 

@@ -19,7 +19,7 @@ The **Gift of Good Fortune** is one of several limited items purchasable at the 
 
 The gifts cost $7,777 each.
 
-Lucky Horseshoe On the head
+[Lucky Horseshoe On the head](https://ding-ding-projects.github.io/oaklands-wiki/file/Lucky_Horseshoe_On_the_head.png/)
 
 ## Attribution
 

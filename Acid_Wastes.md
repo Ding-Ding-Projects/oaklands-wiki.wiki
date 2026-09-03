@@ -2,7 +2,7 @@
 
 Description
 
-The **Acid Wastes** is a secondary location on the Oaklands map, off the coast of [Finlay.](Finlay) It is characterized by its green hues and its expansive acidic waters. It is accessible behind an explodable wall, requiring 3 [Small Bombs](Small_Bomb) to break through. Deep in the cave system exists the [Arena](The_Arena).
+The **Acid Wastes** is a secondary location on the Oaklands map, off the coast of [Finlay.](Finlay_Island) It is characterized by its green hues and its expansive acidic waters. It is accessible behind an explodable wall, requiring 3 [Small Bombs](Small_Bomb) to break through. Deep in the cave system exists the [Arena](The_Arena).
 
 The Acid Wastes has two entrances:
 

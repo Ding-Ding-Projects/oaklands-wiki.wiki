@@ -9,7 +9,7 @@
 | **Version Added** | 1.54.0 |
 | **Purpose** | To buy limiteds |
 
-The **[Lucky Bargains](Lucky_Bargains)** bodega is a shop in Oaklands. The store is owned by [Sean Sean](Sean_Sean). Added in Spring event 2024. Removed in 1.55.5
+The **[Lucky Bargains](Lacky_Bargains)** bodega is a shop in Oaklands. The store is owned by [Sean Sean](Sean_Sean). Added in Spring event 2024. Removed in 1.55.5
 
 ### Inventory
 

@@ -18,7 +18,7 @@ You can help the Oaklands Wiki by expanding it. |
 
 ### Overview
 
-The **Snowdrift Stations A and B** were added in the [1.71.0 Christmas Update](Version_1.71.0) on December 1st, 2024. It was added alongside a full map revamp of the [Snowlands](Snowy_Peaks).
+The **Snowdrift Stations A and B** were added in the [1.71.0 Christmas Update](Version_1.71.0) on December 1st, 2024. It was added alongside a full map revamp of the [Snowlands](Snowlands).
 
 ### Usage
 

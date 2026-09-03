@@ -20,7 +20,7 @@ You can help the Oaklands Wiki by expanding it. |
 
 ### Description
 
-**Red Sandstone** is a common rock found on the shores of the Oke Desert on [Ferwater Island](Ferwater). It is very similar to normal [Sandstone](Sandstone), but with a red coloring as the name implies.
+**Red Sandstone** is a common rock found on the shores of the Oke Desert on [Ferwater Island](Ferwater_Island). It is very similar to normal [Sandstone](Sandstone), but with a red coloring as the name implies.
 
 ### Ores
 
