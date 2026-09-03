@@ -1,0 +1,29 @@
+# Medium Crate
+
+`Items` · `Crates`
+
+## Key facts
+
+| | |
+|---|---|
+| **Island** | Finlay |
+| **Shop** | The Lighthouse |
+| **Price** | $1090 |
+| **Function** | Used to transport items without the worry of items falling out |
+| **Version Added** | v1.23.0 |
+| **Date Added** | 7/13/2023 |
+| **Status** | Obtainable |
+
+_"Crates can be used to store loose items and move them over long distances without accidently spilling them, this variant can hold a total of 4x8. Anchoring the create will anchor everything inside of the crate automatically.8"_
+
+### Description
+
+The Medium Crate costs $1090 and can be found near the [Lighthouse](Lighthouse). When used, it'll allow you to carry items across the map without the worry of dropping items.
+
+## Attribution
+
+Taken from [&ldquo;Medium Crate&rdquo;](https://oaklands.fandom.com/wiki/Medium_Crate) on the Oaklands Wiki, revision `9398`, last edited 2024-01-17T15:25:39Z by **SundownMKII** and its contributors.
+
+Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). An archived snapshot, not a live mirror — corrections belong upstream.
+
+[Read this page on the web](https://ding-ding-projects.github.io/oaklands-wiki/wiki/Medium_Crate/)
